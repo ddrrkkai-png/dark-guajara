@@ -1,0 +1,32 @@
+# Netlify — hospedagem escolhida porque a Vercel exigiu verificação por SMS
+# e o dono do projeto não tem número de telefone para isso.
+#
+# Next.js: o runtime oficial (@netlify/plugin-nextjs) é instalado
+# AUTOMATICAMENTE pelo Netlify em sites Next.js novos e atualizado a cada
+# build. Por isso ele NÃO é fixado aqui nem no package.json: fixar a versão
+# congelaria correções de segurança do runtime.
+# Requisitos do runtime: Next.js >= 13.5 (usamos 16) e Node >= 18.
+#
+# NUNCA adicione redirect curinga de SPA (/* -> /index.html): isso quebra
+# as rotas SSR/API do Next.js silenciosamente. E nunca defina
+# NETLIFY_NEXT_PLUGIN_SKIP=true: desligaria o suporte a SSR/login.
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  # Next.js 16 exige Node >= 20.9; 22 é o LTS atual suportado pelo Netlify.
+  NODE_VERSION = "22"
+
+# Headers de segurança (CSP, HSTS, frame-deny etc.) vivem em UM lugar só:
+# next.config.ts, aplicados pelo runtime a páginas e APIs. Duplicar aqui
+# geraria CSP repetida. A exceção abaixo é o service worker: ele é arquivo
+# estático servido pela CDN, então garantimos o no-cache também na borda —
+# service worker velho em cache prenderia o usuário numa versão antiga.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+    Service-Worker-Allowed = "/"
+    X-Content-Type-Options = "nosniff"
