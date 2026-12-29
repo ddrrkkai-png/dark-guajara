@@ -1,0 +1,4759 @@
+{
+ "municipality": "Guajará-Mirim",
+ "uf": "RO",
+ "ibge_code": "1100106",
+ "source": "CNEFE/IBGE — Censo Demográfico 2022, arquivo 1100106_GUAJARA-MIRIM.csv",
+ "source_url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/11_RO/1100106_GUAJARA-MIRIM.zip",
+ "generated_at": "2026-12-29",
+ "total_addresses": 19955,
+ "neighborhoods": [
+  {
+   "name": "Aldeia Indigena Akyku",
+   "source_name": "ALDEIA INDIGENA AKYKU",
+   "kind": "aldeia_indigena",
+   "address_count": 4
+  },
+  {
+   "name": "Aldeia Indigena Apui",
+   "source_name": "ALDEIA INDIGENA APUI",
+   "kind": "aldeia_indigena",
+   "address_count": 3
+  },
+  {
+   "name": "Aldeia Indigena Baia da Coca",
+   "source_name": "ALDEIA INDIGENA BAIA DA COCA",
+   "kind": "aldeia_indigena",
+   "address_count": 27
+  },
+  {
+   "name": "Aldeia Indigena Baia das Oncas",
+   "source_name": "ALDEIA INDIGENA BAIA DAS ONCAS",
+   "kind": "aldeia_indigena",
+   "address_count": 48
+  },
+  {
+   "name": "Aldeia Indigena Baia do Jatoba",
+   "source_name": "ALDEIA INDIGENA BAIA DO JATOBA",
+   "kind": "aldeia_indigena",
+   "address_count": 14
+  },
+  {
+   "name": "Aldeia Indigena Baia Rica",
+   "source_name": "ALDEIA INDIGENA BAIA RICA",
+   "kind": "aldeia_indigena",
+   "address_count": 6
+  },
+  {
+   "name": "Aldeia Indigena Barranquilha",
+   "source_name": "ALDEIA INDIGENA BARRANQUILHA",
+   "kind": "aldeia_indigena",
+   "address_count": 13
+  },
+  {
+   "name": "Aldeia Indigena Bom Futuro",
+   "source_name": "ALDEIA INDIGENA BOM FUTURO",
+   "kind": "aldeia_indigena",
+   "address_count": 32
+  },
+  {
+   "name": "Aldeia Indigena Bom Jesus 2",
+   "source_name": "ALDEIA INDIGENA BOM JESUS 2",
+   "kind": "aldeia_indigena",
+   "address_count": 20
+  },
+  {
+   "name": "Aldeia Indigena Capoeirinha",
+   "source_name": "ALDEIA INDIGENA CAPOEIRINHA",
+   "kind": "aldeia_indigena",
+   "address_count": 37
+  },
+  {
+   "name": "Aldeia Indigena Castanheira",
+   "source_name": "ALDEIA INDIGENA CASTANHEIRA",
+   "kind": "aldeia_indigena",
+   "address_count": 20
+  },
+  {
+   "name": "Aldeia Indigena Comi Wa Wan",
+   "source_name": "ALDEIA INDIGENA COMI WA WAN",
+   "kind": "aldeia_indigena",
+   "address_count": 13
+  },
+  {
+   "name": "Aldeia Indigena Cristo Rei",
+   "source_name": "ALDEIA INDIGENA CRISTO REI",
+   "kind": "aldeia_indigena",
+   "address_count": 8
+  },
+  {
+   "name": "Aldeia Indigena Del Olinda",
+   "source_name": "ALDEIA INDIGENA DEL OLINDA",
+   "kind": "aldeia_indigena",
+   "address_count": 29
+  },
+  {
+   "name": "Aldeia Indigena Gracas A Deus",
+   "source_name": "ALDEIA INDIGENA GRACAS A DEUS",
+   "kind": "aldeia_indigena",
+   "address_count": 40
+  },
+  {
+   "name": "Aldeia Indigena Laje Velho",
+   "source_name": "ALDEIA INDIGENA LAJE VELHO",
+   "kind": "aldeia_indigena",
+   "address_count": 1
+  },
+  {
+   "name": "Aldeia Indigena Laranjeiras",
+   "source_name": "ALDEIA INDIGENA LARANJEIRAS",
+   "kind": "aldeia_indigena",
+   "address_count": 5
+  },
+  {
+   "name": "Aldeia Indigena Limao",
+   "source_name": "ALDEIA INDIGENA LIMAO",
+   "kind": "aldeia_indigena",
+   "address_count": 2
+  },
+  {
+   "name": "Aldeia Indigena Linha 10",
+   "source_name": "ALDEIA INDIGENA LINHA 10",
+   "kind": "aldeia_indigena",
+   "address_count": 1
+  },
+  {
+   "name": "Aldeia Indigena Mangueira",
+   "source_name": "ALDEIA INDIGENA MANGUEIRA",
+   "kind": "aldeia_indigena",
+   "address_count": 13
+  },
+  {
+   "name": "Aldeia Indigena Mata Verde",
+   "source_name": "ALDEIA INDIGENA MATA VERDE",
+   "kind": "aldeia_indigena",
+   "address_count": 5
+  },
+  {
+   "name": "Aldeia Indigena Novo",
+   "source_name": "ALDEIA INDIGENA NOVO",
+   "kind": "aldeia_indigena",
+   "address_count": 1
+  },
+  {
+   "name": "Aldeia Indigena Ocaia 3",
+   "source_name": "ALDEIA INDIGENA OCAIA 3",
+   "kind": "aldeia_indigena",
+   "address_count": 12
+  },
+  {
+   "name": "Aldeia Indigena Oitava Linha",
+   "source_name": "ALDEIA INDIGENA OITAVA LINHA",
+   "kind": "aldeia_indigena",
+   "address_count": 12
+  },
+  {
+   "name": "Aldeia Indigena Palhal",
+   "source_name": "ALDEIA INDIGENA PALHAL",
+   "kind": "aldeia_indigena",
+   "address_count": 6
+  },
+  {
+   "name": "Aldeia Indigena Pantirop",
+   "source_name": "ALDEIA INDIGENA PANTIROP",
+   "kind": "aldeia_indigena",
+   "address_count": 18
+  },
+  {
+   "name": "Aldeia Indigena Pedral",
+   "source_name": "ALDEIA INDIGENA PEDRAL",
+   "kind": "aldeia_indigena",
+   "address_count": 20
+  },
+  {
+   "name": "Aldeia Indigena Pedreira",
+   "source_name": "ALDEIA INDIGENA PEDREIRA",
+   "kind": "aldeia_indigena",
+   "address_count": 14
+  },
+  {
+   "name": "Aldeia Indigena Piranha",
+   "source_name": "ALDEIA INDIGENA PIRANHA",
+   "kind": "aldeia_indigena",
+   "address_count": 15
+  },
+  {
+   "name": "Aldeia Indigena Pitopo",
+   "source_name": "ALDEIA INDIGENA PITOPO",
+   "kind": "aldeia_indigena",
+   "address_count": 12
+  },
+  {
+   "name": "Aldeia Indigena Ricardo Franco",
+   "source_name": "ALDEIA INDIGENA RICARDO FRANCO",
+   "kind": "aldeia_indigena",
+   "address_count": 129
+  },
+  {
+   "name": "Aldeia Indigena Rio",
+   "source_name": "ALDEIA INDIGENA RIO",
+   "kind": "aldeia_indigena",
+   "address_count": 1
+  },
+  {
+   "name": "Aldeia Indigena Rio Negro Ocaia Central",
+   "source_name": "ALDEIA INDIGENA RIO NEGRO OCAIA CENTRAL",
+   "kind": "aldeia_indigena",
+   "address_count": 83
+  },
+  {
+   "name": "Aldeia Indigena Sagarana",
+   "source_name": "ALDEIA INDIGENA SAGARANA",
+   "kind": "aldeia_indigena",
+   "address_count": 80
+  },
+  {
+   "name": "Aldeia Indigena Santo Andre",
+   "source_name": "ALDEIA INDIGENA SANTO ANDRE",
+   "kind": "aldeia_indigena",
+   "address_count": 94
+  },
+  {
+   "name": "Aldeia Indigena Santo Andre 2",
+   "source_name": "ALDEIA INDIGENA SANTO ANDRE 2",
+   "kind": "aldeia_indigena",
+   "address_count": 24
+  },
+  {
+   "name": "Aldeia Indigena Santo Andre 3",
+   "source_name": "ALDEIA INDIGENA SANTO ANDRE 3",
+   "kind": "aldeia_indigena",
+   "address_count": 5
+  },
+  {
+   "name": "Aldeia Indigena Sao Joao",
+   "source_name": "ALDEIA INDIGENA SAO JOAO",
+   "kind": "aldeia_indigena",
+   "address_count": 21
+  },
+  {
+   "name": "Aldeia Indigena Sao Luis",
+   "source_name": "ALDEIA INDIGENA SAO LUIS",
+   "kind": "aldeia_indigena",
+   "address_count": 10
+  },
+  {
+   "name": "Aldeia Indigena Sao Pessoa",
+   "source_name": "ALDEIA INDIGENA SAO PESSOA",
+   "kind": "aldeia_indigena",
+   "address_count": 1
+  },
+  {
+   "name": "Aldeia Indigena Sapesal",
+   "source_name": "ALDEIA INDIGENA SAPESAL",
+   "kind": "aldeia_indigena",
+   "address_count": 7
+  },
+  {
+   "name": "Aldeia Indigena Semap",
+   "source_name": "ALDEIA INDIGENA SEMAP",
+   "kind": "aldeia_indigena",
+   "address_count": 10
+  },
+  {
+   "name": "Aldeia Indigena Soterio",
+   "source_name": "ALDEIA INDIGENA SOTERIO",
+   "kind": "aldeia_indigena",
+   "address_count": 1
+  },
+  {
+   "name": "Aldeia Indigena Tanajura",
+   "source_name": "ALDEIA INDIGENA TANAJURA",
+   "kind": "aldeia_indigena",
+   "address_count": 77
+  },
+  {
+   "name": "Aldeia Indigena Urussari",
+   "source_name": "ALDEIA INDIGENA URUSSARI",
+   "kind": "aldeia_indigena",
+   "address_count": 32
+  },
+  {
+   "name": "Assentamento Extrativista Baia",
+   "source_name": "ASSENTAMENTO EXTRATIVISTA BAIA",
+   "kind": "bairro",
+   "address_count": 1
+  },
+  {
+   "name": "Assentamento Extrativista Baturite",
+   "source_name": "ASSENTAMENTO EXTRATIVISTA BATURITE",
+   "kind": "bairro",
+   "address_count": 1
+  },
+  {
+   "name": "Assentamento Extrativista Cajueiro",
+   "source_name": "ASSENTAMENTO EXTRATIVISTA CAJUEIRO",
+   "kind": "bairro",
+   "address_count": 4
+  },
+  {
+   "name": "Assentamento Extrativista Fazenda Jandaia",
+   "source_name": "ASSENTAMENTO EXTRATIVISTA FAZENDA JANDAIA",
+   "kind": "bairro",
+   "address_count": 2
+  },
+  {
+   "name": "Assentamento Extrativista Sitio Livino",
+   "source_name": "ASSENTAMENTO EXTRATIVISTA SITIO LIVINO",
+   "kind": "bairro",
+   "address_count": 1
+  },
+  {
+   "name": "Assentamento Extrativista Sitio Sao Pedro",
+   "source_name": "ASSENTAMENTO EXTRATIVISTA SITIO SAO PEDRO",
+   "kind": "bairro",
+   "address_count": 1
+  },
+  {
+   "name": "Bananal",
+   "source_name": "BANANAL",
+   "kind": "bairro",
+   "address_count": 5
+  },
+  {
+   "name": "Bom Sossego",
+   "source_name": "BOM SOSSEGO",
+   "kind": "bairro",
+   "address_count": 237
+  },
+  {
+   "name": "Br 425",
+   "source_name": "BR 425",
+   "kind": "localidade_rural",
+   "address_count": 46
+  },
+  {
+   "name": "Cachoeirinha",
+   "source_name": "CACHOEIRINHA",
+   "kind": "bairro",
+   "address_count": 36
+  },
+  {
+   "name": "Caetano",
+   "source_name": "CAETANO",
+   "kind": "bairro",
+   "address_count": 939
+  },
+  {
+   "name": "Centro",
+   "source_name": "CENTRO",
+   "kind": "bairro",
+   "address_count": 1296
+  },
+  {
+   "name": "Colonia de Pescadores Nova Brasilia",
+   "source_name": "COLONIA DE PESCADORES NOVA BRASILIA",
+   "kind": "bairro",
+   "address_count": 2
+  },
+  {
+   "name": "Comara",
+   "source_name": "COMARA",
+   "kind": "bairro",
+   "address_count": 222
+  },
+  {
+   "name": "Comunidade 3 Jose",
+   "source_name": "COMUNIDADE 3 JOSE",
+   "kind": "comunidade",
+   "address_count": 4
+  },
+  {
+   "name": "Comunidade Alfredo Carneiro",
+   "source_name": "COMUNIDADE ALFREDO CARNEIRO",
+   "kind": "comunidade",
+   "address_count": 26
+  },
+  {
+   "name": "Comunidade Bom Jesus",
+   "source_name": "COMUNIDADE BOM JESUS",
+   "kind": "comunidade",
+   "address_count": 3
+  },
+  {
+   "name": "Comunidade Cajueiro",
+   "source_name": "COMUNIDADE CAJUEIRO",
+   "kind": "comunidade",
+   "address_count": 12
+  },
+  {
+   "name": "Comunidade de Pescadores Nova Brasilia",
+   "source_name": "COMUNIDADE DE PESCADORES NOVA BRASILIA",
+   "kind": "comunidade",
+   "address_count": 9
+  },
+  {
+   "name": "Comunidade Divino Espirito Santo",
+   "source_name": "COMUNIDADE DIVINO ESPIRITO SANTO",
+   "kind": "comunidade",
+   "address_count": 11
+  },
+  {
+   "name": "Comunidade Nossa Senhora do Seringueiro",
+   "source_name": "COMUNIDADE NOSSA SENHORA DO SERINGUEIRO",
+   "kind": "comunidade",
+   "address_count": 9
+  },
+  {
+   "name": "Comunidade Ouro Negro",
+   "source_name": "COMUNIDADE OURO NEGRO",
+   "kind": "comunidade",
+   "address_count": 24
+  },
+  {
+   "name": "Comunidade Petropolis",
+   "source_name": "COMUNIDADE PETROPOLIS",
+   "kind": "comunidade",
+   "address_count": 4
+  },
+  {
+   "name": "Comunidade Ribeirinha Boa Vista",
+   "source_name": "COMUNIDADE RIBEIRINHA BOA VISTA",
+   "kind": "comunidade",
+   "address_count": 17
+  },
+  {
+   "name": "Comunidade Ribeirinha Boca de Sao Joao",
+   "source_name": "COMUNIDADE RIBEIRINHA BOCA DE SAO JOAO",
+   "kind": "comunidade",
+   "address_count": 1
+  },
+  {
+   "name": "Comunidade Ribeirinha Encrenca",
+   "source_name": "COMUNIDADE RIBEIRINHA ENCRENCA",
+   "kind": "comunidade",
+   "address_count": 21
+  },
+  {
+   "name": "Comunidade Ribeirinha Floresta",
+   "source_name": "COMUNIDADE RIBEIRINHA FLORESTA",
+   "kind": "comunidade",
+   "address_count": 27
+  },
+  {
+   "name": "Comunidade Ribeirinha Santa Isabel",
+   "source_name": "COMUNIDADE RIBEIRINHA SANTA ISABEL",
+   "kind": "comunidade",
+   "address_count": 2
+  },
+  {
+   "name": "Comunidade Ribeirinha Santa Isabel 2",
+   "source_name": "COMUNIDADE RIBEIRINHA SANTA ISABEL 2",
+   "kind": "comunidade",
+   "address_count": 2
+  },
+  {
+   "name": "Comunidade Ribeirinha Santa Margarida",
+   "source_name": "COMUNIDADE RIBEIRINHA SANTA MARGARIDA",
+   "kind": "comunidade",
+   "address_count": 33
+  },
+  {
+   "name": "Comunidade Ribeirinha Sitio Santa Isabel",
+   "source_name": "COMUNIDADE RIBEIRINHA SITIO SANTA ISABEL",
+   "kind": "comunidade",
+   "address_count": 2
+  },
+  {
+   "name": "Comunidade Serra Grande",
+   "source_name": "COMUNIDADE SERRA GRANDE",
+   "kind": "comunidade",
+   "address_count": 14
+  },
+  {
+   "name": "Cristo Rey",
+   "source_name": "CRISTO REY",
+   "kind": "bairro",
+   "address_count": 347
+  },
+  {
+   "name": "Dez de Abril",
+   "source_name": "DEZ DE ABRIL",
+   "kind": "bairro",
+   "address_count": 1190
+  },
+  {
+   "name": "Distrito do Iata",
+   "source_name": "DISTRITO DO IATA",
+   "kind": "distrito_ou_generico",
+   "address_count": 606
+  },
+  {
+   "name": "Fatima",
+   "source_name": "FATIMA",
+   "kind": "bairro",
+   "address_count": 1172
+  },
+  {
+   "name": "Gleba Samauma",
+   "source_name": "GLEBA SAMAUMA",
+   "kind": "bairro",
+   "address_count": 10
+  },
+  {
+   "name": "Guajara Mirim",
+   "source_name": "GUAJARA MIRIM",
+   "kind": "distrito_ou_generico",
+   "address_count": 1150
+  },
+  {
+   "name": "Jardim das Esmeraldas",
+   "source_name": "JARDIM DAS ESMERALDAS",
+   "kind": "bairro",
+   "address_count": 1915
+  },
+  {
+   "name": "Liberdade",
+   "source_name": "LIBERDADE",
+   "kind": "bairro",
+   "address_count": 1308
+  },
+  {
+   "name": "Linha 29 C",
+   "source_name": "LINHA 29 C",
+   "kind": "localidade_rural",
+   "address_count": 114
+  },
+  {
+   "name": "Linha 30 C",
+   "source_name": "LINHA 30 C",
+   "kind": "localidade_rural",
+   "address_count": 11
+  },
+  {
+   "name": "Linha e 2",
+   "source_name": "LINHA E 2",
+   "kind": "localidade_rural",
+   "address_count": 4
+  },
+  {
+   "name": "Linha e 3",
+   "source_name": "LINHA E 3",
+   "kind": "localidade_rural",
+   "address_count": 4
+  },
+  {
+   "name": "Nossa Senhora Aparecida",
+   "source_name": "NOSSA SENHORA APARECIDA",
+   "kind": "bairro",
+   "address_count": 1063
+  },
+  {
+   "name": "Nossa Senhora do Seringueiro",
+   "source_name": "NOSSA SENHORA DO SERINGUEIRO",
+   "kind": "bairro",
+   "address_count": 3
+  },
+  {
+   "name": "Nova Colonia",
+   "source_name": "NOVA COLONIA",
+   "kind": "bairro",
+   "address_count": 64
+  },
+  {
+   "name": "Planalto",
+   "source_name": "PLANALTO",
+   "kind": "bairro",
+   "address_count": 48
+  },
+  {
+   "name": "Planalto Ou Nossa Senhora da Aparecida",
+   "source_name": "PLANALTO OU NOSSA SENHORA DA APARECIDA",
+   "kind": "bairro",
+   "address_count": 26
+  },
+  {
+   "name": "Pocao",
+   "source_name": "POCAO",
+   "kind": "bairro",
+   "address_count": 11
+  },
+  {
+   "name": "Pompeu",
+   "source_name": "POMPEU",
+   "kind": "bairro",
+   "address_count": 103
+  },
+  {
+   "name": "Prospero",
+   "source_name": "PROSPERO",
+   "kind": "bairro",
+   "address_count": 672
+  },
+  {
+   "name": "Ramal Brito",
+   "source_name": "RAMAL BRITO",
+   "kind": "localidade_rural",
+   "address_count": 4
+  },
+  {
+   "name": "Ramal Cachoeirinha",
+   "source_name": "RAMAL CACHOEIRINHA",
+   "kind": "localidade_rural",
+   "address_count": 51
+  },
+  {
+   "name": "Ramal do Bicho",
+   "source_name": "RAMAL DO BICHO",
+   "kind": "localidade_rural",
+   "address_count": 13
+  },
+  {
+   "name": "Ramal do Palheta",
+   "source_name": "RAMAL DO PALHETA",
+   "kind": "localidade_rural",
+   "address_count": 5
+  },
+  {
+   "name": "Ramal dos Macacos",
+   "source_name": "RAMAL DOS MACACOS",
+   "kind": "localidade_rural",
+   "address_count": 25
+  },
+  {
+   "name": "Ramal Lago das Garcas",
+   "source_name": "RAMAL LAGO DAS GARCAS",
+   "kind": "localidade_rural",
+   "address_count": 25
+  },
+  {
+   "name": "Ramal Natanael",
+   "source_name": "RAMAL NATANAEL",
+   "kind": "localidade_rural",
+   "address_count": 3
+  },
+  {
+   "name": "Ramal Olho Dagua",
+   "source_name": "RAMAL OLHO DAGUA",
+   "kind": "localidade_rural",
+   "address_count": 4
+  },
+  {
+   "name": "Ramal Saldanha",
+   "source_name": "RAMAL SALDANHA",
+   "kind": "localidade_rural",
+   "address_count": 8
+  },
+  {
+   "name": "Ramal Sao Francisco",
+   "source_name": "RAMAL SAO FRANCISCO",
+   "kind": "localidade_rural",
+   "address_count": 11
+  },
+  {
+   "name": "Santa Luzia",
+   "source_name": "SANTA LUZIA",
+   "kind": "bairro",
+   "address_count": 1282
+  },
+  {
+   "name": "Santo Antonio",
+   "source_name": "SANTO ANTONIO",
+   "kind": "bairro",
+   "address_count": 669
+  },
+  {
+   "name": "Sao Jose",
+   "source_name": "SAO JOSE",
+   "kind": "bairro",
+   "address_count": 511
+  },
+  {
+   "name": "Segundo",
+   "source_name": "SEGUNDO",
+   "kind": "bairro",
+   "address_count": 5
+  },
+  {
+   "name": "Seringueiro",
+   "source_name": "SERINGUEIRO",
+   "kind": "bairro",
+   "address_count": 29
+  },
+  {
+   "name": "Serra Grande",
+   "source_name": "SERRA GRANDE",
+   "kind": "bairro",
+   "address_count": 5
+  },
+  {
+   "name": "Serraria",
+   "source_name": "SERRARIA",
+   "kind": "bairro",
+   "address_count": 951
+  },
+  {
+   "name": "Soldado da Borracha",
+   "source_name": "SOLDADO DA BORRACHA",
+   "kind": "bairro",
+   "address_count": 20
+  },
+  {
+   "name": "Solsol",
+   "source_name": "SOLSOL",
+   "kind": "bairro",
+   "address_count": 29
+  },
+  {
+   "name": "Surpresa",
+   "source_name": "SURPRESA",
+   "kind": "bairro",
+   "address_count": 498
+  },
+  {
+   "name": "Tamandare",
+   "source_name": "TAMANDARE",
+   "kind": "bairro",
+   "address_count": 1477
+  },
+  {
+   "name": "Triangulo",
+   "source_name": "TRIANGULO",
+   "kind": "bairro",
+   "address_count": 464
+  },
+  {
+   "name": "Vai Quem Quer",
+   "source_name": "VAI QUEM QUER",
+   "kind": "bairro",
+   "address_count": 5
+  }
+ ],
+ "streets": [
+  {
+   "neighborhood": "Aldeia Indigena Akyku",
+   "name": "Aldeia Akyku",
+   "source_name": "ALDEIA AKYKU",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Aldeia Indigena Apui",
+   "name": "Rio Guapore",
+   "source_name": "RIO GUAPORE",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Aldeia Indigena Baia da Coca",
+   "name": "Avenida Guapore",
+   "source_name": "AVENIDA GUAPORE",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Aldeia Indigena Baia da Coca",
+   "name": "Linha da Coca",
+   "source_name": "LINHA DA COCA",
+   "address_count": 24
+  },
+  {
+   "neighborhood": "Aldeia Indigena Baia das Oncas",
+   "name": "Baia das Oncas",
+   "source_name": "BAIA DAS ONCAS",
+   "address_count": 48
+  },
+  {
+   "neighborhood": "Aldeia Indigena Baia do Jatoba",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Aldeia Indigena Baia Rica",
+   "name": "Baia Rica",
+   "source_name": "BAIA RICA",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Aldeia Indigena Barranquilha",
+   "name": "Rio Guapore",
+   "source_name": "RIO GUAPORE",
+   "address_count": 13
+  },
+  {
+   "neighborhood": "Aldeia Indigena Bom Futuro",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 32
+  },
+  {
+   "neighborhood": "Aldeia Indigena Bom Jesus 2",
+   "name": "Aldeia Agricultor Bom Jesus 2",
+   "source_name": "ALDEIA AGRICULTOR BOM JESUS 2",
+   "address_count": 18
+  },
+  {
+   "neighborhood": "Aldeia Indigena Bom Jesus 2",
+   "name": "Rio Soterio",
+   "source_name": "RIO SOTERIO",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Aldeia Indigena Capoeirinha",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 37
+  },
+  {
+   "neighborhood": "Aldeia Indigena Castanheira",
+   "name": "Igarape Acaia",
+   "source_name": "IGARAPE ACAIA",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Aldeia Indigena Castanheira",
+   "name": "Rio Negro",
+   "source_name": "RIO NEGRO",
+   "address_count": 7
+  },
+  {
+   "neighborhood": "Aldeia Indigena Castanheira",
+   "name": "Rio Soterio",
+   "source_name": "RIO SOTERIO",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Aldeia Indigena Comi Wa Wan",
+   "name": "Rio Negro",
+   "source_name": "RIO NEGRO",
+   "address_count": 13
+  },
+  {
+   "neighborhood": "Aldeia Indigena Cristo Rei",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Aldeia Indigena Del Olinda",
+   "name": "Rio Guapore",
+   "source_name": "RIO GUAPORE",
+   "address_count": 29
+  },
+  {
+   "neighborhood": "Aldeia Indigena Gracas A Deus",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 40
+  },
+  {
+   "neighborhood": "Aldeia Indigena Laje Velho",
+   "name": "Linha Cinco",
+   "source_name": "LINHA CINCO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Aldeia Indigena Laranjeiras",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Aldeia Indigena Limao",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Aldeia Indigena Linha 10",
+   "name": "Linha Cinco",
+   "source_name": "LINHA CINCO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Aldeia Indigena Mangueira",
+   "name": "Rio Soterio",
+   "source_name": "RIO SOTERIO",
+   "address_count": 13
+  },
+  {
+   "neighborhood": "Aldeia Indigena Mata Verde",
+   "name": "Linha Mata Verde",
+   "source_name": "LINHA MATA VERDE",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Aldeia Indigena Novo",
+   "name": "Linha Doze",
+   "source_name": "LINHA DOZE",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Aldeia Indigena Ocaia 3",
+   "name": "Rio Negro",
+   "source_name": "RIO NEGRO",
+   "address_count": 11
+  },
+  {
+   "neighborhood": "Aldeia Indigena Ocaia 3",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Aldeia Indigena Oitava Linha",
+   "name": "Ramal Bom Sossego",
+   "source_name": "RAMAL BOM SOSSEGO",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Aldeia Indigena Palhal",
+   "name": "Igarape Acaia",
+   "source_name": "IGARAPE ACAIA",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Aldeia Indigena Pantirop",
+   "name": "Igarape Acaia",
+   "source_name": "IGARAPE ACAIA",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Aldeia Indigena Pantirop",
+   "name": "Rio Negro",
+   "source_name": "RIO NEGRO",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Aldeia Indigena Pantirop",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Aldeia Indigena Pedral",
+   "name": "Aldeia Pedral",
+   "source_name": "ALDEIA PEDRAL",
+   "address_count": 20
+  },
+  {
+   "neighborhood": "Aldeia Indigena Pedreira",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Aldeia Indigena Piranha",
+   "name": "Igarape Acaia",
+   "source_name": "IGARAPE ACAIA",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Aldeia Indigena Pitopo",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Aldeia Indigena Ricardo Franco",
+   "name": "Avenida Guapore",
+   "source_name": "AVENIDA GUAPORE",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Aldeia Indigena Ricardo Franco",
+   "name": "Linha Mata Verde",
+   "source_name": "LINHA MATA VERDE",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Aldeia Indigena Ricardo Franco",
+   "name": "Porto Ricardo Franco",
+   "source_name": "PORTO RICARDO FRANCO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Aldeia Indigena Ricardo Franco",
+   "name": "Rio Guapore",
+   "source_name": "RIO GUAPORE",
+   "address_count": 126
+  },
+  {
+   "neighborhood": "Aldeia Indigena Rio Negro Ocaia Central",
+   "name": "Rio Negro",
+   "source_name": "RIO NEGRO",
+   "address_count": 83
+  },
+  {
+   "neighborhood": "Aldeia Indigena Rio",
+   "name": "Rio Soterio",
+   "source_name": "RIO SOTERIO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Aldeia Indigena Sagarana",
+   "name": "Aldeia Sagarana",
+   "source_name": "ALDEIA SAGARANA",
+   "address_count": 79
+  },
+  {
+   "neighborhood": "Aldeia Indigena Sagarana",
+   "name": "Travessa Sagarana",
+   "source_name": "TRAVESSA SAGARANA",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Aldeia Indigena Santo Andre 2",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 24
+  },
+  {
+   "neighborhood": "Aldeia Indigena Santo Andre 3",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Aldeia Indigena Santo Andre",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 94
+  },
+  {
+   "neighborhood": "Aldeia Indigena Sao Joao",
+   "name": "Rio Soterio",
+   "source_name": "RIO SOTERIO",
+   "address_count": 21
+  },
+  {
+   "neighborhood": "Aldeia Indigena Sao Luis",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Aldeia Indigena Sao Pessoa",
+   "name": "Rio Soterio",
+   "source_name": "RIO SOTERIO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Aldeia Indigena Sapesal",
+   "name": "Rio Soterio",
+   "source_name": "RIO SOTERIO",
+   "address_count": 7
+  },
+  {
+   "neighborhood": "Aldeia Indigena Semap",
+   "name": "Ramal Bom Sossego",
+   "source_name": "RAMAL BOM SOSSEGO",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Aldeia Indigena Soterio",
+   "name": "Rio Soterio",
+   "source_name": "RIO SOTERIO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Aldeia Indigena Tanajura",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 77
+  },
+  {
+   "neighborhood": "Aldeia Indigena Urussari",
+   "name": "Avenida Guapore",
+   "source_name": "AVENIDA GUAPORE",
+   "address_count": 29
+  },
+  {
+   "neighborhood": "Aldeia Indigena Urussari",
+   "name": "Rio Guapore",
+   "source_name": "RIO GUAPORE",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Assentamento Extrativista Baia",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Assentamento Extrativista Baturite",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Assentamento Extrativista Cajueiro",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Assentamento Extrativista Fazenda Jandaia",
+   "name": "Ramal Olho Dagua",
+   "source_name": "RAMAL OLHO DAGUA",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Assentamento Extrativista Sitio Livino",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Assentamento Extrativista Sitio Sao Pedro",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Bananal",
+   "name": "Baia Bananal",
+   "source_name": "BAIA BANANAL",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Bananal",
+   "name": "Sitio Bananal",
+   "source_name": "SITIO BANANAL",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Bananal",
+   "name": "Sitio Sao Jose",
+   "source_name": "SITIO SAO JOSE",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Caminho Sem Denominacao",
+   "source_name": "CAMINHO SEM DENOMINACAO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Linha 10",
+   "source_name": "LINHA 10",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Linha 100",
+   "source_name": "LINHA 100",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Linha 11",
+   "source_name": "LINHA 11",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Linha 11a",
+   "source_name": "LINHA 11A",
+   "address_count": 11
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Linha 5",
+   "source_name": "LINHA 5",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Linha 7a",
+   "source_name": "LINHA 7A",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Linha 8",
+   "source_name": "LINHA 8",
+   "address_count": 26
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Linha 8a",
+   "source_name": "LINHA 8A",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Linha 9",
+   "source_name": "LINHA 9",
+   "address_count": 49
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Linha 9a",
+   "source_name": "LINHA 9A",
+   "address_count": 35
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Linha Noninha",
+   "source_name": "LINHA NONINHA",
+   "address_count": 16
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Linha Sete",
+   "source_name": "LINHA SETE",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Ramal Bom Sossego",
+   "source_name": "RAMAL BOM SOSSEGO",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Bom Sossego",
+   "name": "Rodovia Br 421",
+   "source_name": "RODOVIA BR 421",
+   "address_count": 44
+  },
+  {
+   "neighborhood": "Br 425",
+   "name": "Linha 11",
+   "source_name": "LINHA 11",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Br 425",
+   "name": "Rodovia Br 421",
+   "source_name": "RODOVIA BR 421",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Br 425",
+   "name": "Rodovia Br 425",
+   "source_name": "RODOVIA BR 425",
+   "address_count": 43
+  },
+  {
+   "neighborhood": "Cachoeirinha",
+   "name": "Linha 1",
+   "source_name": "LINHA 1",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Cachoeirinha",
+   "name": "Ramal Cachoeirinha",
+   "source_name": "RAMAL CACHOEIRINHA",
+   "address_count": 17
+  },
+  {
+   "neighborhood": "Cachoeirinha",
+   "name": "Ramal Cearense",
+   "source_name": "RAMAL CEARENSE",
+   "address_count": 13
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida 12 de Outubro",
+   "source_name": "AVENIDA 12 DE OUTUBRO",
+   "address_count": 32
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Ana Nery",
+   "source_name": "AVENIDA ANA NERY",
+   "address_count": 24
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Coronel Aluizio Ferreira",
+   "source_name": "AVENIDA CORONEL ALUIZIO FERREIRA",
+   "address_count": 72
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Dom Pedro I",
+   "source_name": "AVENIDA DOM PEDRO I",
+   "address_count": 81
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida dos Estados",
+   "source_name": "AVENIDA DOS ESTADOS",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida dos Pioneiros",
+   "source_name": "AVENIDA DOS PIONEIROS",
+   "address_count": 29
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida dos Seringueiros",
+   "source_name": "AVENIDA DOS SERINGUEIROS",
+   "address_count": 29
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Doutor Mendonca Lima",
+   "source_name": "AVENIDA DOUTOR MENDONCA LIMA",
+   "address_count": 50
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Doze de Julho",
+   "source_name": "AVENIDA DOZE DE JULHO",
+   "address_count": 56
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Doze de Outubro",
+   "source_name": "AVENIDA DOZE DE OUTUBRO",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Duque de Caxias",
+   "source_name": "AVENIDA DUQUE DE CAXIAS",
+   "address_count": 58
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Juliao Gomes",
+   "source_name": "AVENIDA JULIAO GOMES",
+   "address_count": 59
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Leopoldo de Matos",
+   "source_name": "AVENIDA LEOPOLDO DE MATOS",
+   "address_count": 54
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Madeira Mamore",
+   "source_name": "AVENIDA MADEIRA MAMORE",
+   "address_count": 47
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Marcilio Dias",
+   "source_name": "AVENIDA MARCILIO DIAS",
+   "address_count": 47
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Mascarenhas de Moraes",
+   "source_name": "AVENIDA MASCARENHAS DE MORAES",
+   "address_count": 24
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Novo Sertao",
+   "source_name": "AVENIDA NOVO SERTAO",
+   "address_count": 29
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Quintino Bocaiuva",
+   "source_name": "AVENIDA QUINTINO BOCAIUVA",
+   "address_count": 28
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Avenida Quinze de Novembro",
+   "source_name": "AVENIDA QUINZE DE NOVEMBRO",
+   "address_count": 20
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Rua de Servico",
+   "source_name": "RUA DE SERVICO",
+   "address_count": 54
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Rua Francisco Pinheiro",
+   "source_name": "RUA FRANCISCO PINHEIRO",
+   "address_count": 20
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Rua H 3",
+   "source_name": "RUA H 3",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Rua H1 Q",
+   "source_name": "RUA H1 Q",
+   "address_count": 11
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Rua H2 Q",
+   "source_name": "RUA H2 Q",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Rua H4",
+   "source_name": "RUA H4",
+   "address_count": 30
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Rua V 1",
+   "source_name": "RUA V 1",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Rua V 2",
+   "source_name": "RUA V 2",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Rua V 3",
+   "source_name": "RUA V 3",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Caetano",
+   "name": "Rua V 4",
+   "source_name": "RUA V 4",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida 15 de Novembro",
+   "source_name": "AVENIDA 15 DE NOVEMBRO",
+   "address_count": 76
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Antonio Correa da Costa",
+   "source_name": "AVENIDA ANTONIO CORREA DA COSTA",
+   "address_count": 85
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Beira Rio",
+   "source_name": "AVENIDA BEIRA RIO",
+   "address_count": 52
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Benjamin Constant",
+   "source_name": "AVENIDA BENJAMIN CONSTANT",
+   "address_count": 82
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Boucinhas de Menezes",
+   "source_name": "AVENIDA BOUCINHAS DE MENEZES",
+   "address_count": 89
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Candido Rondon",
+   "source_name": "AVENIDA CANDIDO RONDON",
+   "address_count": 23
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Constituicao",
+   "source_name": "AVENIDA CONSTITUICAO",
+   "address_count": 87
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Costa Marques",
+   "source_name": "AVENIDA COSTA MARQUES",
+   "address_count": 74
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Dom Pedro Ii",
+   "source_name": "AVENIDA DOM PEDRO II",
+   "address_count": 37
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Dom Pedroii",
+   "source_name": "AVENIDA DOM PEDROII",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Doutor Lewerger",
+   "source_name": "AVENIDA DOUTOR LEWERGER",
+   "address_count": 49
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Doutor Mendonca Lima",
+   "source_name": "AVENIDA DOUTOR MENDONCA LIMA",
+   "address_count": 86
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Getulio Vargas",
+   "source_name": "AVENIDA GETULIO VARGAS",
+   "address_count": 35
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Leopoldo de Matos",
+   "source_name": "AVENIDA LEOPOLDO DE MATOS",
+   "address_count": 100
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Manoel Murtinho",
+   "source_name": "AVENIDA MANOEL MURTINHO",
+   "address_count": 71
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Marechal Deodoro",
+   "source_name": "AVENIDA MARECHAL DEODORO",
+   "address_count": 88
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Pimenta Bueno",
+   "source_name": "AVENIDA PIMENTA BUENO",
+   "address_count": 29
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Porto Carreiro",
+   "source_name": "AVENIDA PORTO CARREIRO",
+   "address_count": 13
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Presidente Dutra",
+   "source_name": "AVENIDA PRESIDENTE DUTRA",
+   "address_count": 77
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Quintino Bocaiuva",
+   "source_name": "AVENIDA QUINTINO BOCAIUVA",
+   "address_count": 60
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Avenida Santos Dumont",
+   "source_name": "AVENIDA SANTOS DUMONT",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Beco Sem Denominacao",
+   "source_name": "BECO SEM DENOMINACAO",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Praca Barao do Rio Branco",
+   "source_name": "PRACA BARAO DO RIO BRANCO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Praca Doutor Mario Correa",
+   "source_name": "PRACA DOUTOR MARIO CORREA",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Travessa dos Navegantes",
+   "source_name": "TRAVESSA DOS NAVEGANTES",
+   "address_count": 30
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Travessa Militar",
+   "source_name": "TRAVESSA MILITAR",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Centro",
+   "name": "Travessa Nicolau Jorge",
+   "source_name": "TRAVESSA NICOLAU JORGE",
+   "address_count": 18
+  },
+  {
+   "neighborhood": "Colonia de Pescadores Nova Brasilia",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Comara",
+   "name": "Estrada Palheta",
+   "source_name": "ESTRADA PALHETA",
+   "address_count": 35
+  },
+  {
+   "neighborhood": "Comara",
+   "name": "Ramal Cearense",
+   "source_name": "RAMAL CEARENSE",
+   "address_count": 17
+  },
+  {
+   "neighborhood": "Comara",
+   "name": "Ramal Chiquinho",
+   "source_name": "RAMAL CHIQUINHO",
+   "address_count": 63
+  },
+  {
+   "neighborhood": "Comara",
+   "name": "Ramal do Arteiro",
+   "source_name": "RAMAL DO ARTEIRO",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Comara",
+   "name": "Ramal do Gaucho",
+   "source_name": "RAMAL DO GAUCHO",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Comara",
+   "name": "Ramal do Parana",
+   "source_name": "RAMAL DO PARANA",
+   "address_count": 40
+  },
+  {
+   "neighborhood": "Comara",
+   "name": "Ramal Lago das Garcas",
+   "source_name": "RAMAL LAGO DAS GARCAS",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Comara",
+   "name": "Ramal Ribamar",
+   "source_name": "RAMAL RIBAMAR",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Comara",
+   "name": "Ramal Trinta e Tres",
+   "source_name": "RAMAL TRINTA E TRES",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Comara",
+   "name": "Ramal Vinte e Oito",
+   "source_name": "RAMAL VINTE E OITO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Comara",
+   "name": "Ramal Ze Arteiro",
+   "source_name": "RAMAL ZE ARTEIRO",
+   "address_count": 23
+  },
+  {
+   "neighborhood": "Comara",
+   "name": "Rua Comara",
+   "source_name": "RUA COMARA",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Comara",
+   "name": "Sitio Atalaia",
+   "source_name": "SITIO ATALAIA",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Comunidade 3 Jose",
+   "name": "Rio Ouro Preto",
+   "source_name": "RIO OURO PRETO",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Comunidade Alfredo Carneiro",
+   "name": "Ramal do Tigrao",
+   "source_name": "RAMAL DO TIGRAO",
+   "address_count": 26
+  },
+  {
+   "neighborhood": "Comunidade Bom Jesus",
+   "name": "Ramal Cachoeirinha",
+   "source_name": "RAMAL CACHOEIRINHA",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Comunidade Cajueiro",
+   "name": "Comunidade Reserva Federal Extrativista Cajueiro",
+   "source_name": "COMUNIDADE RESERVA FEDERAL EXTRATIVISTA CAJUEIRO",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Comunidade de Pescadores Nova Brasilia",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Comunidade Divino Espirito Santo",
+   "name": "Rio Ouro Preto",
+   "source_name": "RIO OURO PRETO",
+   "address_count": 11
+  },
+  {
+   "neighborhood": "Comunidade Nossa Senhora do Seringueiro",
+   "name": "Rio Ouro Preto",
+   "source_name": "RIO OURO PRETO",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Comunidade Ouro Negro",
+   "name": "Rio Ouro Preto",
+   "source_name": "RIO OURO PRETO",
+   "address_count": 24
+  },
+  {
+   "neighborhood": "Comunidade Petropolis",
+   "name": "Rio Ouro Preto",
+   "source_name": "RIO OURO PRETO",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Comunidade Ribeirinha Boa Vista",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 17
+  },
+  {
+   "neighborhood": "Comunidade Ribeirinha Boca de Sao Joao",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Comunidade Ribeirinha Encrenca",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 21
+  },
+  {
+   "neighborhood": "Comunidade Ribeirinha Floresta",
+   "name": "Rio Ouro Preto",
+   "source_name": "RIO OURO PRETO",
+   "address_count": 27
+  },
+  {
+   "neighborhood": "Comunidade Ribeirinha Santa Isabel 2",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Comunidade Ribeirinha Santa Isabel",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Comunidade Ribeirinha Santa Margarida",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 33
+  },
+  {
+   "neighborhood": "Comunidade Ribeirinha Sitio Santa Isabel",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Comunidade Serra Grande",
+   "name": "Rio Ouro Preto",
+   "source_name": "RIO OURO PRETO",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Comunidade Serra Grande",
+   "name": "Sitio Bom Viver",
+   "source_name": "SITIO BOM VIVER",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Cristo Rey",
+   "name": "Avenida 12 de Outubro",
+   "source_name": "AVENIDA 12 DE OUTUBRO",
+   "address_count": 47
+  },
+  {
+   "neighborhood": "Cristo Rey",
+   "name": "Avenida Benjamin Constant",
+   "source_name": "AVENIDA BENJAMIN CONSTANT",
+   "address_count": 44
+  },
+  {
+   "neighborhood": "Cristo Rey",
+   "name": "Avenida Boucinhas de Menezes",
+   "source_name": "AVENIDA BOUCINHAS DE MENEZES",
+   "address_count": 53
+  },
+  {
+   "neighborhood": "Cristo Rey",
+   "name": "Avenida Constituicao",
+   "source_name": "AVENIDA CONSTITUICAO",
+   "address_count": 22
+  },
+  {
+   "neighborhood": "Cristo Rey",
+   "name": "Avenida Costa Marques",
+   "source_name": "AVENIDA COSTA MARQUES",
+   "address_count": 33
+  },
+  {
+   "neighborhood": "Cristo Rey",
+   "name": "Avenida Dom Pedro Ii",
+   "source_name": "AVENIDA DOM PEDRO II",
+   "address_count": 7
+  },
+  {
+   "neighborhood": "Cristo Rey",
+   "name": "Avenida Doze de Julho",
+   "source_name": "AVENIDA DOZE DE JULHO",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Cristo Rey",
+   "name": "Avenida Madeira Mamore",
+   "source_name": "AVENIDA MADEIRA MAMORE",
+   "address_count": 34
+  },
+  {
+   "neighborhood": "Cristo Rey",
+   "name": "Avenida Manoel Murtinho",
+   "source_name": "AVENIDA MANOEL MURTINHO",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Cristo Rey",
+   "name": "Avenida Marcilio Dias",
+   "source_name": "AVENIDA MARCILIO DIAS",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Cristo Rey",
+   "name": "Avenida Pimenta Bueno",
+   "source_name": "AVENIDA PIMENTA BUENO",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Cristo Rey",
+   "name": "Avenida Presidente Dutra",
+   "source_name": "AVENIDA PRESIDENTE DUTRA",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Cristo Rey",
+   "name": "Avenida Quintino Bocaiuva",
+   "source_name": "AVENIDA QUINTINO BOCAIUVA",
+   "address_count": 55
+  },
+  {
+   "neighborhood": "Cristo Rey",
+   "name": "Travessa Nicolau Jorge",
+   "source_name": "TRAVESSA NICOLAU JORGE",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida 15 de Novembro",
+   "source_name": "AVENIDA 15 DE NOVEMBRO",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida 21 de Junho",
+   "source_name": "AVENIDA 21 DE JUNHO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Antonio Correa da Costa",
+   "source_name": "AVENIDA ANTONIO CORREA DA COSTA",
+   "address_count": 96
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Antonio Luis de Macedo",
+   "source_name": "AVENIDA ANTONIO LUIS DE MACEDO",
+   "address_count": 33
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Castelo Branco",
+   "source_name": "AVENIDA CASTELO BRANCO",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Coronel Aluizio Ferreira",
+   "source_name": "AVENIDA CORONEL ALUIZIO FERREIRA",
+   "address_count": 55
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Dom Pedro I",
+   "source_name": "AVENIDA DOM PEDRO I",
+   "address_count": 59
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida dos Pioneiros",
+   "source_name": "AVENIDA DOS PIONEIROS",
+   "address_count": 72
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida dos Seringueiros",
+   "source_name": "AVENIDA DOS SERINGUEIROS",
+   "address_count": 34
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Doutor Lewerger",
+   "source_name": "AVENIDA DOUTOR LEWERGER",
+   "address_count": 182
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Estevao Correa",
+   "source_name": "AVENIDA ESTEVAO CORREA",
+   "address_count": 64
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Juliao Gomes",
+   "source_name": "AVENIDA JULIAO GOMES",
+   "address_count": 69
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Marechal Deodoro",
+   "source_name": "AVENIDA MARECHAL DEODORO",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Mascarenhas de Moraes",
+   "source_name": "AVENIDA MASCARENHAS DE MORAES",
+   "address_count": 16
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Novo Sertao",
+   "source_name": "AVENIDA NOVO SERTAO",
+   "address_count": 62
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Oito de Dezembro",
+   "source_name": "AVENIDA OITO DE DEZEMBRO",
+   "address_count": 76
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Primeiro de Maio",
+   "source_name": "AVENIDA PRIMEIRO DE MAIO",
+   "address_count": 94
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Princesa Isabel",
+   "source_name": "AVENIDA PRINCESA ISABEL",
+   "address_count": 126
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Toufic Melhen Bouchabki",
+   "source_name": "AVENIDA TOUFIC MELHEN BOUCHABKI",
+   "address_count": 21
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Avenida Vinte e Um de Julho",
+   "source_name": "AVENIDA VINTE E UM DE JULHO",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Dez de Abril",
+   "name": "Rua Duque de Caxias",
+   "source_name": "RUA DUQUE DE CAXIAS",
+   "address_count": 79
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Avenida Aluizio Ferreira",
+   "source_name": "AVENIDA ALUIZIO FERREIRA",
+   "address_count": 37
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Avenida Amazonas",
+   "source_name": "AVENIDA AMAZONAS",
+   "address_count": 36
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Avenida Ceara",
+   "source_name": "AVENIDA CEARA",
+   "address_count": 20
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Avenida Coronel Aluizio Ferreira",
+   "source_name": "AVENIDA CORONEL ALUIZIO FERREIRA",
+   "address_count": 18
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Avenida Coronel Jorge Texeira",
+   "source_name": "AVENIDA CORONEL JORGE TEXEIRA",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Avenida Guanabara",
+   "source_name": "AVENIDA GUANABARA",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Avenida Mamore",
+   "source_name": "AVENIDA MAMORE",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Avenida Novo Sertao",
+   "source_name": "AVENIDA NOVO SERTAO",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Avenida Rio Branco",
+   "source_name": "AVENIDA RIO BRANCO",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Avenida Roraima",
+   "source_name": "AVENIDA RORAIMA",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Avenida Territorio Federal de Rondonia",
+   "source_name": "AVENIDA TERRITORIO FEDERAL DE RONDONIA",
+   "address_count": 60
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Distrito Sete",
+   "source_name": "DISTRITO SETE",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Estrada de Ferro Madeira Mamore",
+   "source_name": "ESTRADA DE FERRO MADEIRA MAMORE",
+   "address_count": 57
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Estrada Primeira Linha",
+   "source_name": "ESTRADA PRIMEIRA LINHA",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Linha 1",
+   "source_name": "LINHA 1",
+   "address_count": 72
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Linha 2",
+   "source_name": "LINHA 2",
+   "address_count": 61
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Linha 3",
+   "source_name": "LINHA 3",
+   "address_count": 23
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Linha 5",
+   "source_name": "LINHA 5",
+   "address_count": 41
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Linha 6",
+   "source_name": "LINHA 6",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Linha Cinco",
+   "source_name": "LINHA CINCO",
+   "address_count": 18
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Linha Sete",
+   "source_name": "LINHA SETE",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Linha Tres",
+   "source_name": "LINHA TRES",
+   "address_count": 13
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Rodovia Br 425",
+   "source_name": "RODOVIA BR 425",
+   "address_count": 79
+  },
+  {
+   "neighborhood": "Distrito do Iata",
+   "name": "Travessa Tres",
+   "source_name": "TRAVESSA TRES",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida 11",
+   "source_name": "AVENIDA 11",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Abrao Azulay",
+   "source_name": "AVENIDA ABRAO AZULAY",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Antonio Luis de Macedo",
+   "source_name": "AVENIDA ANTONIO LUIS DE MACEDO",
+   "address_count": 95
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Bolivia",
+   "source_name": "AVENIDA BOLIVIA",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Capitao Alipio",
+   "source_name": "AVENIDA CAPITAO ALIPIO",
+   "address_count": 33
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Coronel Aluizio Ferreira",
+   "source_name": "AVENIDA CORONEL ALUIZIO FERREIRA",
+   "address_count": 22
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Dom Pedro I",
+   "source_name": "AVENIDA DOM PEDRO I",
+   "address_count": 35
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Domingos Correia de Araujo",
+   "source_name": "AVENIDA DOMINGOS CORREIA DE ARAUJO",
+   "address_count": 45
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida dos Pioneiros",
+   "source_name": "AVENIDA DOS PIONEIROS",
+   "address_count": 55
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida dos Seringueiros",
+   "source_name": "AVENIDA DOS SERINGUEIROS",
+   "address_count": 127
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Giacomo Casara",
+   "source_name": "AVENIDA GIACOMO CASARA",
+   "address_count": 65
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Jose Cardoso Alves",
+   "source_name": "AVENIDA JOSE CARDOSO ALVES",
+   "address_count": 76
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Josue Teixeira da Silva",
+   "source_name": "AVENIDA JOSUE TEIXEIRA DA SILVA",
+   "address_count": 23
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Juliao Gomes",
+   "source_name": "AVENIDA JULIAO GOMES",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Mario Peixe de Souza",
+   "source_name": "AVENIDA MARIO PEIXE DE SOUZA",
+   "address_count": 63
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Miguel Hatzinakis",
+   "source_name": "AVENIDA MIGUEL HATZINAKIS",
+   "address_count": 41
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Nossa Senhora de Fatima",
+   "source_name": "AVENIDA NOSSA SENHORA DE FATIMA",
+   "address_count": 89
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Novo Sertao",
+   "source_name": "AVENIDA NOVO SERTAO",
+   "address_count": 81
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Oito",
+   "source_name": "AVENIDA OITO",
+   "address_count": 22
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Toufic Melhem Bouchabki",
+   "source_name": "AVENIDA TOUFIC MELHEM BOUCHABKI",
+   "address_count": 106
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Avenida Youssif Melhem Bouchabki",
+   "source_name": "AVENIDA YOUSSIF MELHEM BOUCHABKI",
+   "address_count": 46
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Beco Um",
+   "source_name": "BECO UM",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Conjunto Perola",
+   "source_name": "CONJUNTO PEROLA",
+   "address_count": 19
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Rua 10",
+   "source_name": "RUA 10",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Rua 8",
+   "source_name": "RUA 8",
+   "address_count": 31
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Rua Josue Teixeira da Silva",
+   "source_name": "RUA JOSUE TEIXEIRA DA SILVA",
+   "address_count": 31
+  },
+  {
+   "neighborhood": "Fatima",
+   "name": "Rua Nove",
+   "source_name": "RUA NOVE",
+   "address_count": 23
+  },
+  {
+   "neighborhood": "Gleba Samauma",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida 11",
+   "source_name": "AVENIDA 11",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Abrao Azulay",
+   "source_name": "AVENIDA ABRAO AZULAY",
+   "address_count": 11
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Balbino Maciel",
+   "source_name": "AVENIDA BALBINO MACIEL",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Bolivia",
+   "source_name": "AVENIDA BOLIVIA",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida dos Pioneiros",
+   "source_name": "AVENIDA DOS PIONEIROS",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida dos Seringueiros",
+   "source_name": "AVENIDA DOS SERINGUEIROS",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Doutor Lewerger",
+   "source_name": "AVENIDA DOUTOR LEWERGER",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Duque de Caxias",
+   "source_name": "AVENIDA DUQUE DE CAXIAS",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Estevao Correa",
+   "source_name": "AVENIDA ESTEVAO CORREA",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Guapore",
+   "source_name": "AVENIDA GUAPORE",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Jose Bonifacio",
+   "source_name": "AVENIDA JOSE BONIFACIO",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Josue Teixeira da Silva",
+   "source_name": "AVENIDA JOSUE TEIXEIRA DA SILVA",
+   "address_count": 18
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Mario Peixe de Souza",
+   "source_name": "AVENIDA MARIO PEIXE DE SOUZA",
+   "address_count": 7
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Mascarenhas de Moraes",
+   "source_name": "AVENIDA MASCARENHAS DE MORAES",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Miguel Hatzinakis",
+   "source_name": "AVENIDA MIGUEL HATZINAKIS",
+   "address_count": 22
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Nossa Senhora de Fatima",
+   "source_name": "AVENIDA NOSSA SENHORA DE FATIMA",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Oito de Dezembro",
+   "source_name": "AVENIDA OITO DE DEZEMBRO",
+   "address_count": 13
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Porto Carreiro",
+   "source_name": "AVENIDA PORTO CARREIRO",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Princesa Isabel",
+   "source_name": "AVENIDA PRINCESA ISABEL",
+   "address_count": 20
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Avenida Youssif Melhem Bouchabki",
+   "source_name": "AVENIDA YOUSSIF MELHEM BOUCHABKI",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Caminho Agricultor Em Frente Castanheira",
+   "source_name": "CAMINHO AGRICULTOR EM FRENTE CASTANHEIRA",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Entrada do Palheta",
+   "source_name": "ENTRADA DO PALHETA",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Estrada de Ferro Madeira Mamore",
+   "source_name": "ESTRADA DE FERRO MADEIRA MAMORE",
+   "address_count": 26
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Estrada Palheta",
+   "source_name": "ESTRADA PALHETA",
+   "address_count": 54
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Estrada Paulo Leoncio",
+   "source_name": "ESTRADA PAULO LEONCIO",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ferrovia Madeira Mamore",
+   "source_name": "FERROVIA MADEIRA MAMORE",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Linha 10",
+   "source_name": "LINHA 10",
+   "address_count": 27
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Linha 6",
+   "source_name": "LINHA 6",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Linha 7a",
+   "source_name": "LINHA 7A",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Linha Cinco",
+   "source_name": "LINHA CINCO",
+   "address_count": 71
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Linha da Serra",
+   "source_name": "LINHA DA SERRA",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Linha Doze",
+   "source_name": "LINHA DOZE",
+   "address_count": 52
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Linha Sete",
+   "source_name": "LINHA SETE",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Prolongamento da Avenida Beira Rio",
+   "source_name": "PROLONGAMENTO DA AVENIDA BEIRA RIO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Prolongamento da Avenida Porto Carreiro",
+   "source_name": "PROLONGAMENTO DA AVENIDA PORTO CARREIRO",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Abacaba",
+   "source_name": "RAMAL ABACABA",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Aeroporto",
+   "source_name": "RAMAL AEROPORTO",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Arylu",
+   "source_name": "RAMAL ARYLU",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Atalibio",
+   "source_name": "RAMAL ATALIBIO",
+   "address_count": 38
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Bom Sossego",
+   "source_name": "RAMAL BOM SOSSEGO",
+   "address_count": 43
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Cachoeirinha",
+   "source_name": "RAMAL CACHOEIRINHA",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Cemape",
+   "source_name": "RAMAL CEMAPE",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal da Orta",
+   "source_name": "RAMAL DA ORTA",
+   "address_count": 29
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal da Saldanha",
+   "source_name": "RAMAL DA SALDANHA",
+   "address_count": 7
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Deilma",
+   "source_name": "RAMAL DEILMA",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal do Brito",
+   "source_name": "RAMAL DO BRITO",
+   "address_count": 24
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal do Carmo",
+   "source_name": "RAMAL DO CARMO",
+   "address_count": 67
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal do Otilio",
+   "source_name": "RAMAL DO OTILIO",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal do Pompeu",
+   "source_name": "RAMAL DO POMPEU",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal do Prospero",
+   "source_name": "RAMAL DO PROSPERO",
+   "address_count": 21
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal do Valdir",
+   "source_name": "RAMAL DO VALDIR",
+   "address_count": 7
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Floresta",
+   "source_name": "RAMAL FLORESTA",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Jc",
+   "source_name": "RAMAL JC",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Jr",
+   "source_name": "RAMAL JR",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Lago das Garcas",
+   "source_name": "RAMAL LAGO DAS GARCAS",
+   "address_count": 18
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Laide",
+   "source_name": "RAMAL LAIDE",
+   "address_count": 30
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Malaquias",
+   "source_name": "RAMAL MALAQUIAS",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Natanael",
+   "source_name": "RAMAL NATANAEL",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Olho Dagua",
+   "source_name": "RAMAL OLHO DAGUA",
+   "address_count": 64
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Rubira",
+   "source_name": "RAMAL RUBIRA",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Saldanha",
+   "source_name": "RAMAL SALDANHA",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Santa Luzia",
+   "source_name": "RAMAL SANTA LUZIA",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Santinho",
+   "source_name": "RAMAL SANTINHO",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Sem Denominacao 11",
+   "source_name": "RAMAL SEM DENOMINACAO 11",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Semap",
+   "source_name": "RAMAL SEMAP",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Soldado da Borracha",
+   "source_name": "RAMAL SOLDADO DA BORRACHA",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Uniao",
+   "source_name": "RAMAL UNIAO",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Ramal Vareta",
+   "source_name": "RAMAL VARETA",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rio Negro",
+   "source_name": "RIO NEGRO",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rio Soterio",
+   "source_name": "RIO SOTERIO",
+   "address_count": 46
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rodovia Br 421",
+   "source_name": "RODOVIA BR 421",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rodovia Br 425",
+   "source_name": "RODOVIA BR 425",
+   "address_count": 16
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rua 10",
+   "source_name": "RUA 10",
+   "address_count": 7
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rua 8",
+   "source_name": "RUA 8",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rua da Aeronautica",
+   "source_name": "RUA DA AERONAUTICA",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rua Damata",
+   "source_name": "RUA DAMATA",
+   "address_count": 31
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rua Imigrantes",
+   "source_name": "RUA IMIGRANTES",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rua Joao Ferreira da Costa",
+   "source_name": "RUA JOAO FERREIRA DA COSTA",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rua Sem Denominacao",
+   "source_name": "RUA SEM DENOMINACAO",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rua Sem Denominacao 10",
+   "source_name": "RUA SEM DENOMINACAO 10",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rua Sem Denominacao 2",
+   "source_name": "RUA SEM DENOMINACAO 2",
+   "address_count": 22
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rua Sem Denominacao 3",
+   "source_name": "RUA SEM DENOMINACAO 3",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rua Sem Denominacao 5",
+   "source_name": "RUA SEM DENOMINACAO 5",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Rua Sem Denominacao 9",
+   "source_name": "RUA SEM DENOMINACAO 9",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Guajara Mirim",
+   "name": "Via Transversal",
+   "source_name": "VIA TRANSVERSAL",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Adail Rabelo de Brito",
+   "source_name": "AVENIDA ADAIL RABELO DE BRITO",
+   "address_count": 34
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Almerindo Ribeiro dos Santos",
+   "source_name": "AVENIDA ALMERINDO RIBEIRO DOS SANTOS",
+   "address_count": 22
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Antonio Correa da Costa",
+   "source_name": "AVENIDA ANTONIO CORREA DA COSTA",
+   "address_count": 69
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Antonio Luis de Macedo",
+   "source_name": "AVENIDA ANTONIO LUIS DE MACEDO",
+   "address_count": 164
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Cinquenta e Tres",
+   "source_name": "AVENIDA CINQUENTA E TRES",
+   "address_count": 11
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Cinquenta e Um",
+   "source_name": "AVENIDA CINQUENTA E UM",
+   "address_count": 32
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Dario Gomes do Nascimento",
+   "source_name": "AVENIDA DARIO GOMES DO NASCIMENTO",
+   "address_count": 54
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Donaldo Pereira do Patrocinio",
+   "source_name": "AVENIDA DONALDO PEREIRA DO PATROCINIO",
+   "address_count": 75
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida dos Missionarios",
+   "source_name": "AVENIDA DOS MISSIONARIOS",
+   "address_count": 62
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Doutor Lewerger",
+   "source_name": "AVENIDA DOUTOR LEWERGER",
+   "address_count": 80
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Emilio Rodrigo Santiago",
+   "source_name": "AVENIDA EMILIO RODRIGO SANTIAGO",
+   "address_count": 25
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Estevao Correa",
+   "source_name": "AVENIDA ESTEVAO CORREA",
+   "address_count": 146
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Francisco Pacheco Duarte",
+   "source_name": "AVENIDA FRANCISCO PACHECO DUARTE",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Guilherme Sanches",
+   "source_name": "AVENIDA GUILHERME SANCHES",
+   "address_count": 39
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Jose Cardoso Alves",
+   "source_name": "AVENIDA JOSE CARDOSO ALVES",
+   "address_count": 86
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Marechal Deodoro",
+   "source_name": "AVENIDA MARECHAL DEODORO",
+   "address_count": 24
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Miguel Hatzinakis",
+   "source_name": "AVENIDA MIGUEL HATZINAKIS",
+   "address_count": 36
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Oito de Dezembro",
+   "source_name": "AVENIDA OITO DE DEZEMBRO",
+   "address_count": 98
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Orlando Cardoso Freire",
+   "source_name": "AVENIDA ORLANDO CARDOSO FREIRE",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Pentecostal",
+   "source_name": "AVENIDA PENTECOSTAL",
+   "address_count": 64
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Primeiro de Maio",
+   "source_name": "AVENIDA PRIMEIRO DE MAIO",
+   "address_count": 90
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Princesa Isabel",
+   "source_name": "AVENIDA PRINCESA ISABEL",
+   "address_count": 123
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Quarenta e Sete",
+   "source_name": "AVENIDA QUARENTA E SETE",
+   "address_count": 57
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Salomao Justiniano de Melgar",
+   "source_name": "AVENIDA SALOMAO JUSTINIANO DE MELGAR",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Toufic Melhem Bouchabki",
+   "source_name": "AVENIDA TOUFIC MELHEM BOUCHABKI",
+   "address_count": 202
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Trinta e Nove",
+   "source_name": "AVENIDA TRINTA E NOVE",
+   "address_count": 52
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Trinta e Sete",
+   "source_name": "AVENIDA TRINTA E SETE",
+   "address_count": 28
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Avenida Youssif Melhem Bouchabki",
+   "source_name": "AVENIDA YOUSSIF MELHEM BOUCHABKI",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Beco 01",
+   "source_name": "BECO 01",
+   "address_count": 13
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Beco 15",
+   "source_name": "BECO 15",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Beco 2",
+   "source_name": "BECO 2",
+   "address_count": 35
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Beco 3",
+   "source_name": "BECO 3",
+   "address_count": 57
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Beco Sem Denominacao 1",
+   "source_name": "BECO SEM DENOMINACAO 1",
+   "address_count": 20
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Beco Um",
+   "source_name": "BECO UM",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Ramal da Comara",
+   "source_name": "RAMAL DA COMARA",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Rodovia Br 425",
+   "source_name": "RODOVIA BR 425",
+   "address_count": 20
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Rua Sem Denominacao",
+   "source_name": "RUA SEM DENOMINACAO",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Rua Sem Denominacao 6",
+   "source_name": "RUA SEM DENOMINACAO 6",
+   "address_count": 11
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Rua Sem Denominacao 7",
+   "source_name": "RUA SEM DENOMINACAO 7",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Jardim das Esmeraldas",
+   "name": "Rua Sem Denominacao 8",
+   "source_name": "RUA SEM DENOMINACAO 8",
+   "address_count": 7
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida 15 de Novembro",
+   "source_name": "AVENIDA 15 DE NOVEMBRO",
+   "address_count": 33
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Antonio Correa da Costa",
+   "source_name": "AVENIDA ANTONIO CORREA DA COSTA",
+   "address_count": 82
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Antonio Luis de Macedo",
+   "source_name": "AVENIDA ANTONIO LUIS DE MACEDO",
+   "address_count": 21
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Bandeirantes",
+   "source_name": "AVENIDA BANDEIRANTES",
+   "address_count": 118
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Bolivia",
+   "source_name": "AVENIDA BOLIVIA",
+   "address_count": 70
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Capitao Alipio",
+   "source_name": "AVENIDA CAPITAO ALIPIO",
+   "address_count": 81
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Domingos Correia de Araujo",
+   "source_name": "AVENIDA DOMINGOS CORREIA DE ARAUJO",
+   "address_count": 65
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida dos Seringueiros",
+   "source_name": "AVENIDA DOS SERINGUEIROS",
+   "address_count": 30
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Doutor Lewerger",
+   "source_name": "AVENIDA DOUTOR LEWERGER",
+   "address_count": 116
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Estevao Correa",
+   "source_name": "AVENIDA ESTEVAO CORREA",
+   "address_count": 82
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Forte Principe",
+   "source_name": "AVENIDA FORTE PRINCIPE",
+   "address_count": 13
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Giacomo Casara",
+   "source_name": "AVENIDA GIACOMO CASARA",
+   "address_count": 47
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Guapore",
+   "source_name": "AVENIDA GUAPORE",
+   "address_count": 45
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Jose Cardoso Alves",
+   "source_name": "AVENIDA JOSE CARDOSO ALVES",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Marechal Deodoro",
+   "source_name": "AVENIDA MARECHAL DEODORO",
+   "address_count": 97
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Nossa Senhora de Fatima",
+   "source_name": "AVENIDA NOSSA SENHORA DE FATIMA",
+   "address_count": 54
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Oito de Dezembro",
+   "source_name": "AVENIDA OITO DE DEZEMBRO",
+   "address_count": 82
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Primeiro de Maio",
+   "source_name": "AVENIDA PRIMEIRO DE MAIO",
+   "address_count": 93
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Princesa Isabel",
+   "source_name": "AVENIDA PRINCESA ISABEL",
+   "address_count": 79
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Quinze de Novembro",
+   "source_name": "AVENIDA QUINZE DE NOVEMBRO",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Avenida Toufic Melhem Bouchabki",
+   "source_name": "AVENIDA TOUFIC MELHEM BOUCHABKI",
+   "address_count": 37
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Beco 03",
+   "source_name": "BECO 03",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Travessa Mutirao I",
+   "source_name": "TRAVESSA MUTIRAO I",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Travessa Mutirao Ii",
+   "source_name": "TRAVESSA MUTIRAO II",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Travessa Mutirao Iii",
+   "source_name": "TRAVESSA MUTIRAO III",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Liberdade",
+   "name": "Travessa Mutirao Iv",
+   "source_name": "TRAVESSA MUTIRAO IV",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Linha 29 C",
+   "name": "Linha 29 C",
+   "source_name": "LINHA 29 C",
+   "address_count": 114
+  },
+  {
+   "neighborhood": "Linha 30 C",
+   "name": "Linha 30 C",
+   "source_name": "LINHA 30 C",
+   "address_count": 11
+  },
+  {
+   "neighborhood": "Linha e 2",
+   "name": "Linha e 2",
+   "source_name": "LINHA E 2",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Linha e 3",
+   "name": "Linha e 3",
+   "source_name": "LINHA E 3",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida 12 de Outubro",
+   "source_name": "AVENIDA 12 DE OUTUBRO",
+   "address_count": 84
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida 15 de Novembro",
+   "source_name": "AVENIDA 15 DE NOVEMBRO",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Almerindo Ribeiro dos Santos",
+   "source_name": "AVENIDA ALMERINDO RIBEIRO DOS SANTOS",
+   "address_count": 26
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Ana Nery",
+   "source_name": "AVENIDA ANA NERY",
+   "address_count": 22
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Bandeirantes",
+   "source_name": "AVENIDA BANDEIRANTES",
+   "address_count": 35
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Bolivia",
+   "source_name": "AVENIDA BOLIVIA",
+   "address_count": 36
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Capitao Alipio",
+   "source_name": "AVENIDA CAPITAO ALIPIO",
+   "address_count": 32
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Domingos Correia de Araujo",
+   "source_name": "AVENIDA DOMINGOS CORREIA DE ARAUJO",
+   "address_count": 65
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida dos Seringueiros",
+   "source_name": "AVENIDA DOS SERINGUEIROS",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Doutor Mendonca Lima",
+   "source_name": "AVENIDA DOUTOR MENDONCA LIMA",
+   "address_count": 37
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Doze de Julho",
+   "source_name": "AVENIDA DOZE DE JULHO",
+   "address_count": 72
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Forte Principe",
+   "source_name": "AVENIDA FORTE PRINCIPE",
+   "address_count": 50
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Francisco Pacheco Duarte",
+   "source_name": "AVENIDA FRANCISCO PACHECO DUARTE",
+   "address_count": 34
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Giacomo Casara",
+   "source_name": "AVENIDA GIACOMO CASARA",
+   "address_count": 67
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Guapore",
+   "source_name": "AVENIDA GUAPORE",
+   "address_count": 52
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Leopoldo de Matos",
+   "source_name": "AVENIDA LEOPOLDO DE MATOS",
+   "address_count": 50
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Madeira Mamore",
+   "source_name": "AVENIDA MADEIRA MAMORE",
+   "address_count": 93
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Marcilio Dias",
+   "source_name": "AVENIDA MARCILIO DIAS",
+   "address_count": 52
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Nossa Senhora de Fatima",
+   "source_name": "AVENIDA NOSSA SENHORA DE FATIMA",
+   "address_count": 54
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Quintino Bocaiuva",
+   "source_name": "AVENIDA QUINTINO BOCAIUVA",
+   "address_count": 63
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Avenida Salomao Justiniano de Melgar",
+   "source_name": "AVENIDA SALOMAO JUSTINIANO DE MELGAR",
+   "address_count": 41
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Beco Sem Denominacao",
+   "source_name": "BECO SEM DENOMINACAO",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Rodovia Br 425",
+   "source_name": "RODOVIA BR 425",
+   "address_count": 22
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Rua Sem Denominacao",
+   "source_name": "RUA SEM DENOMINACAO",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Nossa Senhora Aparecida",
+   "name": "Travessa 219",
+   "source_name": "TRAVESSA 219",
+   "address_count": 47
+  },
+  {
+   "neighborhood": "Nossa Senhora do Seringueiro",
+   "name": "Rio Ouro Preto",
+   "source_name": "RIO OURO PRETO",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Nova Colonia",
+   "name": "Baia Bananal",
+   "source_name": "BAIA BANANAL",
+   "address_count": 13
+  },
+  {
+   "neighborhood": "Nova Colonia",
+   "name": "Ramal Brito",
+   "source_name": "RAMAL BRITO",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Nova Colonia",
+   "name": "Ramal do Tigrao",
+   "source_name": "RAMAL DO TIGRAO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Nova Colonia",
+   "name": "Ramal Lago das Garcas",
+   "source_name": "RAMAL LAGO DAS GARCAS",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Nova Colonia",
+   "name": "Ramal Uniao",
+   "source_name": "RAMAL UNIAO",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Nova Colonia",
+   "name": "Rio Ouro Preto",
+   "source_name": "RIO OURO PRETO",
+   "address_count": 30
+  },
+  {
+   "neighborhood": "Nova Colonia",
+   "name": "Sitio Bananal",
+   "source_name": "SITIO BANANAL",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Nova Colonia",
+   "name": "Sitio Sao Jose",
+   "source_name": "SITIO SAO JOSE",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Planalto Ou Nossa Senhora da Aparecida",
+   "name": "Avenida Trinta e Oito",
+   "source_name": "AVENIDA TRINTA E OITO",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Planalto Ou Nossa Senhora da Aparecida",
+   "name": "Beco Um",
+   "source_name": "BECO UM",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Planalto Ou Nossa Senhora da Aparecida",
+   "name": "Rodovia Br 425",
+   "source_name": "RODOVIA BR 425",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Planalto Ou Nossa Senhora da Aparecida",
+   "name": "Rua Sem Denominacao 1",
+   "source_name": "RUA SEM DENOMINACAO 1",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Planalto Ou Nossa Senhora da Aparecida",
+   "name": "Rua Sem Denominacao 2",
+   "source_name": "RUA SEM DENOMINACAO 2",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Planalto Ou Nossa Senhora da Aparecida",
+   "name": "Rua Sem Denominacao 3",
+   "source_name": "RUA SEM DENOMINACAO 3",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Planalto Ou Nossa Senhora da Aparecida",
+   "name": "Rua Sem Denominacao 5",
+   "source_name": "RUA SEM DENOMINACAO 5",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Planalto",
+   "name": "Avenida Ana Nery",
+   "source_name": "AVENIDA ANA NERY",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Planalto",
+   "name": "Avenida Capitao Alipio",
+   "source_name": "AVENIDA CAPITAO ALIPIO",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Planalto",
+   "name": "Avenida Domingos Correia de Araujo",
+   "source_name": "AVENIDA DOMINGOS CORREIA DE ARAUJO",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Planalto",
+   "name": "Avenida Giacomo Casara",
+   "source_name": "AVENIDA GIACOMO CASARA",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Planalto",
+   "name": "Avenida Marcilio Dias",
+   "source_name": "AVENIDA MARCILIO DIAS",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Planalto",
+   "name": "Avenida Nossa Senhora de Fatima",
+   "source_name": "AVENIDA NOSSA SENHORA DE FATIMA",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Planalto",
+   "name": "Estrada de Ferro Madeira Mamore",
+   "source_name": "ESTRADA DE FERRO MADEIRA MAMORE",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Planalto",
+   "name": "Travessa 54",
+   "source_name": "TRAVESSA 54",
+   "address_count": 11
+  },
+  {
+   "neighborhood": "Pocao",
+   "name": "Rio Pacaas Novos",
+   "source_name": "RIO PACAAS NOVOS",
+   "address_count": 11
+  },
+  {
+   "neighborhood": "Pompeu",
+   "name": "Barranco Pompeu",
+   "source_name": "BARRANCO POMPEU",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Pompeu",
+   "name": "Ramal do Estevao",
+   "source_name": "RAMAL DO ESTEVAO",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Pompeu",
+   "name": "Ramal do Pompeu",
+   "source_name": "RAMAL DO POMPEU",
+   "address_count": 80
+  },
+  {
+   "neighborhood": "Pompeu",
+   "name": "Ramal Por do Sol",
+   "source_name": "RAMAL POR DO SOL",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Pompeu",
+   "name": "Ramal Sao Francisco",
+   "source_name": "RAMAL SAO FRANCISCO",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Pompeu",
+   "name": "Ramal Sitio",
+   "source_name": "RAMAL SITIO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Pompeu",
+   "name": "Travessa Pompeu",
+   "source_name": "TRAVESSA POMPEU",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Almerindo Ribeiro dos Santos",
+   "source_name": "AVENIDA ALMERINDO RIBEIRO DOS SANTOS",
+   "address_count": 25
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Antonio Correa da Costa",
+   "source_name": "AVENIDA ANTONIO CORREA DA COSTA",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Antonio Luis de Macedo",
+   "source_name": "AVENIDA ANTONIO LUIS DE MACEDO",
+   "address_count": 40
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Doutor Lewerger",
+   "source_name": "AVENIDA DOUTOR LEWERGER",
+   "address_count": 41
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Estevao Correa",
+   "source_name": "AVENIDA ESTEVAO CORREA",
+   "address_count": 62
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Forte Principe",
+   "source_name": "AVENIDA FORTE PRINCIPE",
+   "address_count": 67
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Francisco Pacheco Duarte",
+   "source_name": "AVENIDA FRANCISCO PACHECO DUARTE",
+   "address_count": 34
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Guapore",
+   "source_name": "AVENIDA GUAPORE",
+   "address_count": 30
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Jose Cardoso Alves",
+   "source_name": "AVENIDA JOSE CARDOSO ALVES",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Jose Carlos Nery",
+   "source_name": "AVENIDA JOSE CARLOS NERY",
+   "address_count": 33
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Marechal Deodoro",
+   "source_name": "AVENIDA MARECHAL DEODORO",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Oito de Dezembro",
+   "source_name": "AVENIDA OITO DE DEZEMBRO",
+   "address_count": 67
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Orlando Cardoso Freire",
+   "source_name": "AVENIDA ORLANDO CARDOSO FREIRE",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Primeiro de Maio",
+   "source_name": "AVENIDA PRIMEIRO DE MAIO",
+   "address_count": 54
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Princesa Isabel",
+   "source_name": "AVENIDA PRINCESA ISABEL",
+   "address_count": 81
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Quinze de Novembro",
+   "source_name": "AVENIDA QUINZE DE NOVEMBRO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Salomao Justiniano de Melgar",
+   "source_name": "AVENIDA SALOMAO JUSTINIANO DE MELGAR",
+   "address_count": 62
+  },
+  {
+   "neighborhood": "Prospero",
+   "name": "Avenida Toufic Melhem Bouchabki",
+   "source_name": "AVENIDA TOUFIC MELHEM BOUCHABKI",
+   "address_count": 60
+  },
+  {
+   "neighborhood": "Ramal Brito",
+   "name": "Ramal Brito",
+   "source_name": "RAMAL BRITO",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Ramal Cachoeirinha",
+   "name": "Ramal Cachoeirinha",
+   "source_name": "RAMAL CACHOEIRINHA",
+   "address_count": 51
+  },
+  {
+   "neighborhood": "Ramal do Bicho",
+   "name": "Ramal Cachoeirinha",
+   "source_name": "RAMAL CACHOEIRINHA",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Ramal do Bicho",
+   "name": "Ramal do Bicho",
+   "source_name": "RAMAL DO BICHO",
+   "address_count": 11
+  },
+  {
+   "neighborhood": "Ramal do Palheta",
+   "name": "Estrada Palheta",
+   "source_name": "ESTRADA PALHETA",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Ramal dos Macacos",
+   "name": "Ramal Cachoeirinha",
+   "source_name": "RAMAL CACHOEIRINHA",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Ramal dos Macacos",
+   "name": "Ramal dos Macacos",
+   "source_name": "RAMAL DOS MACACOS",
+   "address_count": 20
+  },
+  {
+   "neighborhood": "Ramal dos Macacos",
+   "name": "Rio Ouro Preto",
+   "source_name": "RIO OURO PRETO",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Ramal Lago das Garcas",
+   "name": "Ramal Lago das Garcas",
+   "source_name": "RAMAL LAGO DAS GARCAS",
+   "address_count": 25
+  },
+  {
+   "neighborhood": "Ramal Natanael",
+   "name": "Ramal Natanael",
+   "source_name": "RAMAL NATANAEL",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Ramal Olho Dagua",
+   "name": "Ramal Olho Dagua",
+   "source_name": "RAMAL OLHO DAGUA",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Ramal Saldanha",
+   "name": "Ramal da Saldanha",
+   "source_name": "RAMAL DA SALDANHA",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Ramal Sao Francisco",
+   "name": "Ramal Sao Francisco",
+   "source_name": "RAMAL SAO FRANCISCO",
+   "address_count": 11
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Abrao Azulay",
+   "source_name": "AVENIDA ABRAO AZULAY",
+   "address_count": 33
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Antonio Luis de Macedo",
+   "source_name": "AVENIDA ANTONIO LUIS DE MACEDO",
+   "address_count": 68
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Balbino Maciel",
+   "source_name": "AVENIDA BALBINO MACIEL",
+   "address_count": 75
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Castelo Branco",
+   "source_name": "AVENIDA CASTELO BRANCO",
+   "address_count": 103
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Dom Pedro I",
+   "source_name": "AVENIDA DOM PEDRO I",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Duque de Caxias",
+   "source_name": "AVENIDA DUQUE DE CAXIAS",
+   "address_count": 72
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Estevao Correa",
+   "source_name": "AVENIDA ESTEVAO CORREA",
+   "address_count": 48
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Jose Bonifacio",
+   "source_name": "AVENIDA JOSE BONIFACIO",
+   "address_count": 40
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Jose Cardoso Alves",
+   "source_name": "AVENIDA JOSE CARDOSO ALVES",
+   "address_count": 69
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Josue Teixeira da Silva",
+   "source_name": "AVENIDA JOSUE TEIXEIRA DA SILVA",
+   "address_count": 60
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Mario Peixe de Souza",
+   "source_name": "AVENIDA MARIO PEIXE DE SOUZA",
+   "address_count": 84
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Mascarenhas de Moraes",
+   "source_name": "AVENIDA MASCARENHAS DE MORAES",
+   "address_count": 94
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Miguel Hatzinakis",
+   "source_name": "AVENIDA MIGUEL HATZINAKIS",
+   "address_count": 68
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Oito",
+   "source_name": "AVENIDA OITO",
+   "address_count": 76
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Osvaldo Cruz",
+   "source_name": "AVENIDA OSVALDO CRUZ",
+   "address_count": 65
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Princesa Isabel",
+   "source_name": "AVENIDA PRINCESA ISABEL",
+   "address_count": 16
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Sete",
+   "source_name": "AVENIDA SETE",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Toufic Melhen Bouchabki",
+   "source_name": "AVENIDA TOUFIC MELHEN BOUCHABKI",
+   "address_count": 76
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Vinte e Um de Julho",
+   "source_name": "AVENIDA VINTE E UM DE JULHO",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Vinte e Um de Junho",
+   "source_name": "AVENIDA VINTE E UM DE JUNHO",
+   "address_count": 76
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Avenida Youssif Melhem Bouchabki",
+   "source_name": "AVENIDA YOUSSIF MELHEM BOUCHABKI",
+   "address_count": 76
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Beco Buriti",
+   "source_name": "BECO BURITI",
+   "address_count": 7
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Beco Oito",
+   "source_name": "BECO OITO",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Beco Sem Denominacao",
+   "source_name": "BECO SEM DENOMINACAO",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Beco Um",
+   "source_name": "BECO UM",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Rua 10",
+   "source_name": "RUA 10",
+   "address_count": 24
+  },
+  {
+   "neighborhood": "Santa Luzia",
+   "name": "Rua Duque de Caxias",
+   "source_name": "RUA DUQUE DE CAXIAS",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Antonio Luis de Macedo",
+   "source_name": "AVENIDA ANTONIO LUIS DE MACEDO",
+   "address_count": 51
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Campos Sales",
+   "source_name": "AVENIDA CAMPOS SALES",
+   "address_count": 55
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Candido Rondon",
+   "source_name": "AVENIDA CANDIDO RONDON",
+   "address_count": 7
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Dez de Abril",
+   "source_name": "AVENIDA DEZ DE ABRIL",
+   "address_count": 37
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Dom Xavier Rey",
+   "source_name": "AVENIDA DOM XAVIER REY",
+   "address_count": 19
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Estevao Correa",
+   "source_name": "AVENIDA ESTEVAO CORREA",
+   "address_count": 35
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Jose Bonifacio",
+   "source_name": "AVENIDA JOSE BONIFACIO",
+   "address_count": 46
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Jose Cardoso Alves",
+   "source_name": "AVENIDA JOSE CARDOSO ALVES",
+   "address_count": 64
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Mario Peixe de Souza",
+   "source_name": "AVENIDA MARIO PEIXE DE SOUZA",
+   "address_count": 20
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Miguel Hatzinakis",
+   "source_name": "AVENIDA MIGUEL HATZINAKIS",
+   "address_count": 49
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Nove",
+   "source_name": "AVENIDA NOVE",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Oito",
+   "source_name": "AVENIDA OITO",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Princesa Isabel",
+   "source_name": "AVENIDA PRINCESA ISABEL",
+   "address_count": 36
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Rocha Leal",
+   "source_name": "AVENIDA ROCHA LEAL",
+   "address_count": 52
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Santos Dumont",
+   "source_name": "AVENIDA SANTOS DUMONT",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Sete",
+   "source_name": "AVENIDA SETE",
+   "address_count": 17
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Tiradentes",
+   "source_name": "AVENIDA TIRADENTES",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Toufic Melhen Bouchabki",
+   "source_name": "AVENIDA TOUFIC MELHEN BOUCHABKI",
+   "address_count": 63
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Treze de Setembro",
+   "source_name": "AVENIDA TREZE DE SETEMBRO",
+   "address_count": 50
+  },
+  {
+   "neighborhood": "Santo Antonio",
+   "name": "Avenida Uilfise Melhem Abichabki",
+   "source_name": "AVENIDA UILFISE MELHEM ABICHABKI",
+   "address_count": 28
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Alameda Sao Jose",
+   "source_name": "ALAMEDA SAO JOSE",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Antonio Correa da Costa",
+   "source_name": "AVENIDA ANTONIO CORREA DA COSTA",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Candido Rondon",
+   "source_name": "AVENIDA CANDIDO RONDON",
+   "address_count": 46
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Dez de Abril",
+   "source_name": "AVENIDA DEZ DE ABRIL",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Doutor Lewerger",
+   "source_name": "AVENIDA DOUTOR LEWERGER",
+   "address_count": 29
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Estevao Correa",
+   "source_name": "AVENIDA ESTEVAO CORREA",
+   "address_count": 35
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Firmo de Matos",
+   "source_name": "AVENIDA FIRMO DE MATOS",
+   "address_count": 64
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Oito de Dezembro",
+   "source_name": "AVENIDA OITO DE DEZEMBRO",
+   "address_count": 66
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Osvaldo Cruz",
+   "source_name": "AVENIDA OSVALDO CRUZ",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Pimenta Bueno",
+   "source_name": "AVENIDA PIMENTA BUENO",
+   "address_count": 20
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Porto Carreiro",
+   "source_name": "AVENIDA PORTO CARREIRO",
+   "address_count": 54
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Primeiro de Maio",
+   "source_name": "AVENIDA PRIMEIRO DE MAIO",
+   "address_count": 34
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Princesa Isabel",
+   "source_name": "AVENIDA PRINCESA ISABEL",
+   "address_count": 87
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Rocha Leal",
+   "source_name": "AVENIDA ROCHA LEAL",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Santos Dumont",
+   "source_name": "AVENIDA SANTOS DUMONT",
+   "address_count": 10
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Toufic Melhem Bouchabki",
+   "source_name": "AVENIDA TOUFIC MELHEM BOUCHABKI",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Avenida Treze de Setembro",
+   "source_name": "AVENIDA TREZE DE SETEMBRO",
+   "address_count": 11
+  },
+  {
+   "neighborhood": "Sao Jose",
+   "name": "Beco do Macedo",
+   "source_name": "BECO DO MACEDO",
+   "address_count": 16
+  },
+  {
+   "neighborhood": "Segundo",
+   "name": "Ferrovia Madeira Mamore",
+   "source_name": "FERROVIA MADEIRA MAMORE",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Seringueiro",
+   "name": "Ramal Nova Esperanca",
+   "source_name": "RAMAL NOVA ESPERANCA",
+   "address_count": 25
+  },
+  {
+   "neighborhood": "Seringueiro",
+   "name": "Ramal Seringueiro",
+   "source_name": "RAMAL SERINGUEIRO",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Seringueiro",
+   "name": "Ramal Soldado da Borracha",
+   "source_name": "RAMAL SOLDADO DA BORRACHA",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Serra Grande",
+   "name": "Ramal Cachoeirinha",
+   "source_name": "RAMAL CACHOEIRINHA",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida 10 de Abril",
+   "source_name": "AVENIDA 10 DE ABRIL",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida 15 de Novembro",
+   "source_name": "AVENIDA 15 DE NOVEMBRO",
+   "address_count": 85
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Antonio Correa da Costa",
+   "source_name": "AVENIDA ANTONIO CORREA DA COSTA",
+   "address_count": 84
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Balbino Maciel",
+   "source_name": "AVENIDA BALBINO MACIEL",
+   "address_count": 41
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Campos Sales",
+   "source_name": "AVENIDA CAMPOS SALES",
+   "address_count": 56
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Candido Rondon",
+   "source_name": "AVENIDA CANDIDO RONDON",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Castelo Branco",
+   "source_name": "AVENIDA CASTELO BRANCO",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Dom Xavier Rey",
+   "source_name": "AVENIDA DOM XAVIER REY",
+   "address_count": 66
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Doutor Lewerger",
+   "source_name": "AVENIDA DOUTOR LEWERGER",
+   "address_count": 108
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Firmo de Matos",
+   "source_name": "AVENIDA FIRMO DE MATOS",
+   "address_count": 17
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Jose Bonifacio",
+   "source_name": "AVENIDA JOSE BONIFACIO",
+   "address_count": 37
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Marechal Deodoro",
+   "source_name": "AVENIDA MARECHAL DEODORO",
+   "address_count": 123
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Oito de Dezembro",
+   "source_name": "AVENIDA OITO DE DEZEMBRO",
+   "address_count": 47
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Osvaldo Cruz",
+   "source_name": "AVENIDA OSVALDO CRUZ",
+   "address_count": 40
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Porto Carreiro",
+   "source_name": "AVENIDA PORTO CARREIRO",
+   "address_count": 17
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Primeiro de Maio",
+   "source_name": "AVENIDA PRIMEIRO DE MAIO",
+   "address_count": 48
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Princesa Isabel",
+   "source_name": "AVENIDA PRINCESA ISABEL",
+   "address_count": 52
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Rocha Leal",
+   "source_name": "AVENIDA ROCHA LEAL",
+   "address_count": 17
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Santos Dumont",
+   "source_name": "AVENIDA SANTOS DUMONT",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Tiradentes",
+   "source_name": "AVENIDA TIRADENTES",
+   "address_count": 47
+  },
+  {
+   "neighborhood": "Serraria",
+   "name": "Avenida Treze de Setembro",
+   "source_name": "AVENIDA TREZE DE SETEMBRO",
+   "address_count": 13
+  },
+  {
+   "neighborhood": "Soldado da Borracha",
+   "name": "Ramal Soldado da Borracha",
+   "source_name": "RAMAL SOLDADO DA BORRACHA",
+   "address_count": 20
+  },
+  {
+   "neighborhood": "Solsol",
+   "name": "Caminho Sem Denominacao",
+   "source_name": "CAMINHO SEM DENOMINACAO",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Solsol",
+   "name": "Linha 4",
+   "source_name": "LINHA 4",
+   "address_count": 11
+  },
+  {
+   "neighborhood": "Solsol",
+   "name": "Linha 5",
+   "source_name": "LINHA 5",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Solsol",
+   "name": "Ramal Sol Sol",
+   "source_name": "RAMAL SOL SOL",
+   "address_count": 14
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Avenida Dom Rei",
+   "source_name": "AVENIDA DOM REI",
+   "address_count": 66
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Avenida Guapore",
+   "source_name": "AVENIDA GUAPORE",
+   "address_count": 35
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Avenida Inacio Opinim",
+   "source_name": "AVENIDA INACIO OPINIM",
+   "address_count": 20
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Avenida Salomao Justiniano de Melgar",
+   "source_name": "AVENIDA SALOMAO JUSTINIANO DE MELGAR",
+   "address_count": 34
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Avenida Tancredo Farias de Matos",
+   "source_name": "AVENIDA TANCREDO FARIAS DE MATOS",
+   "address_count": 18
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Avenida Walter Bartolo",
+   "source_name": "AVENIDA WALTER BARTOLO",
+   "address_count": 56
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Caminho Entrada da Chacara Paulista",
+   "source_name": "CAMINHO ENTRADA DA CHACARA PAULISTA",
+   "address_count": 2
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Linha 12",
+   "source_name": "LINHA 12",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Linha 14",
+   "source_name": "LINHA 14",
+   "address_count": 12
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Linha 16",
+   "source_name": "LINHA 16",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Linha 18",
+   "source_name": "LINHA 18",
+   "address_count": 16
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Linha 24",
+   "source_name": "LINHA 24",
+   "address_count": 7
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Linha 26",
+   "source_name": "LINHA 26",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Linha 30",
+   "source_name": "LINHA 30",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Linha de Sagarana",
+   "source_name": "LINHA DE SAGARANA",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Linha Sem Denominacao",
+   "source_name": "LINHA SEM DENOMINACAO",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Ramal da Pista de Pouso",
+   "source_name": "RAMAL DA PISTA DE POUSO",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Rio Guapore",
+   "source_name": "RIO GUAPORE",
+   "address_count": 25
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Rua 5",
+   "source_name": "RUA 5",
+   "address_count": 5
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Rua Carmelo Cortez",
+   "source_name": "RUA CARMELO CORTEZ",
+   "address_count": 30
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Rua Dom Roberto",
+   "source_name": "RUA DOM ROBERTO",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Rua Galvao Modesto",
+   "source_name": "RUA GALVAO MODESTO",
+   "address_count": 17
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Rua Jorge Teixeira",
+   "source_name": "RUA JORGE TEIXEIRA",
+   "address_count": 18
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Rua Jose Cangaty",
+   "source_name": "RUA JOSE CANGATY",
+   "address_count": 17
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Rua Jose Palachai",
+   "source_name": "RUA JOSE PALACHAI",
+   "address_count": 7
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Rua Pedro Cesario",
+   "source_name": "RUA PEDRO CESARIO",
+   "address_count": 18
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Rua Raimundo Rodrigues",
+   "source_name": "RUA RAIMUNDO RODRIGUES",
+   "address_count": 3
+  },
+  {
+   "neighborhood": "Surpresa",
+   "name": "Rua Rosa Cortez",
+   "source_name": "RUA ROSA CORTEZ",
+   "address_count": 26
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida 10 de Abril",
+   "source_name": "AVENIDA 10 DE ABRIL",
+   "address_count": 79
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida 12 de Outubro",
+   "source_name": "AVENIDA 12 DE OUTUBRO",
+   "address_count": 79
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida 13 de Setembro",
+   "source_name": "AVENIDA 13 DE SETEMBRO",
+   "address_count": 91
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida 15 de Novembro",
+   "source_name": "AVENIDA 15 DE NOVEMBRO",
+   "address_count": 32
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Ana Nery",
+   "source_name": "AVENIDA ANA NERY",
+   "address_count": 67
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Balbino Maciel",
+   "source_name": "AVENIDA BALBINO MACIEL",
+   "address_count": 8
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Beira Rio",
+   "source_name": "AVENIDA BEIRA RIO",
+   "address_count": 40
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Campos Sales",
+   "source_name": "AVENIDA CAMPOS SALES",
+   "address_count": 110
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Candido Rondon",
+   "source_name": "AVENIDA CANDIDO RONDON",
+   "address_count": 53
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Dom Xavier Rey",
+   "source_name": "AVENIDA DOM XAVIER REY",
+   "address_count": 25
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida dos Estados",
+   "source_name": "AVENIDA DOS ESTADOS",
+   "address_count": 35
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Doutor Mendonca Lima",
+   "source_name": "AVENIDA DOUTOR MENDONCA LIMA",
+   "address_count": 78
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Doze de Julho",
+   "source_name": "AVENIDA DOZE DE JULHO",
+   "address_count": 68
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Firmo de Matos",
+   "source_name": "AVENIDA FIRMO DE MATOS",
+   "address_count": 71
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Getulio Vargas",
+   "source_name": "AVENIDA GETULIO VARGAS",
+   "address_count": 4
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Jose Bonifacio",
+   "source_name": "AVENIDA JOSE BONIFACIO",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Leopoldo de Matos",
+   "source_name": "AVENIDA LEOPOLDO DE MATOS",
+   "address_count": 135
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Madeira Mamore",
+   "source_name": "AVENIDA MADEIRA MAMORE",
+   "address_count": 80
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Marcilio Dias",
+   "source_name": "AVENIDA MARCILIO DIAS",
+   "address_count": 47
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Pimenta Bueno",
+   "source_name": "AVENIDA PIMENTA BUENO",
+   "address_count": 16
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Porto Carreiro",
+   "source_name": "AVENIDA PORTO CARREIRO",
+   "address_count": 55
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Quintino Bocaiuva",
+   "source_name": "AVENIDA QUINTINO BOCAIUVA",
+   "address_count": 98
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Rocha Leal",
+   "source_name": "AVENIDA ROCHA LEAL",
+   "address_count": 141
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Santos Dumont",
+   "source_name": "AVENIDA SANTOS DUMONT",
+   "address_count": 53
+  },
+  {
+   "neighborhood": "Tamandare",
+   "name": "Avenida Tiradentes",
+   "source_name": "AVENIDA TIRADENTES",
+   "address_count": 6
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Beira Rio",
+   "source_name": "AVENIDA BEIRA RIO",
+   "address_count": 7
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Benjamin Constant",
+   "source_name": "AVENIDA BENJAMIN CONSTANT",
+   "address_count": 9
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Boucinhas de Menezes",
+   "source_name": "AVENIDA BOUCINHAS DE MENEZES",
+   "address_count": 40
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Constituicao",
+   "source_name": "AVENIDA CONSTITUICAO",
+   "address_count": 30
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Costa Marques",
+   "source_name": "AVENIDA COSTA MARQUES",
+   "address_count": 47
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Dom Pedro Ii",
+   "source_name": "AVENIDA DOM PEDRO II",
+   "address_count": 13
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Doutor Lewerger",
+   "source_name": "AVENIDA DOUTOR LEWERGER",
+   "address_count": 62
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Estevao Correa",
+   "source_name": "AVENIDA ESTEVAO CORREA",
+   "address_count": 18
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Getulio Vargas",
+   "source_name": "AVENIDA GETULIO VARGAS",
+   "address_count": 26
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Manoel Murtinho",
+   "source_name": "AVENIDA MANOEL MURTINHO",
+   "address_count": 1
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Oito de Dezembro",
+   "source_name": "AVENIDA OITO DE DEZEMBRO",
+   "address_count": 37
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Pimenta Bueno",
+   "source_name": "AVENIDA PIMENTA BUENO",
+   "address_count": 15
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Presidente Dutra",
+   "source_name": "AVENIDA PRESIDENTE DUTRA",
+   "address_count": 42
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Primeiro de Maio",
+   "source_name": "AVENIDA PRIMEIRO DE MAIO",
+   "address_count": 23
+  },
+  {
+   "neighborhood": "Triangulo",
+   "name": "Avenida Princesa Isabel",
+   "source_name": "AVENIDA PRINCESA ISABEL",
+   "address_count": 94
+  },
+  {
+   "neighborhood": "Vai Quem Quer",
+   "name": "Ramal Cachoeirinha",
+   "source_name": "RAMAL CACHOEIRINHA",
+   "address_count": 5
+  }
+ ]
+}
