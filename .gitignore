@@ -1,0 +1,9 @@
+node_modules/
+.netlify/
+.next/
+.env*.local
+.env
+*.log
+coverage/
+.DS_Store
+*.tsbuildinfo
